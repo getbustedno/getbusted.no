@@ -1,10 +1,9 @@
 {
- "title": "November 2026",
- "updated": "2026-11-18",
+ "title": "Desember 2026",
+ "updated": "2026-12-01",
  "cards": [
   {
    "id": "2611-01",
-   "lang": "no",
    "pack": "original",
    "type": "pekeleken",
    "spice": 1,
@@ -12,47 +11,20 @@
   },
   {
    "id": "2611-02",
-   "lang": "no",
    "pack": "original",
    "type": "drikk_om",
    "spice": 1,
    "text": "ropt «GOOOL!» i en situasjon som ikke hadde noe med fotball å gjøre"
   },
   {
-   "id": "2611-03",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "handlet noe på Black Friday som fortsatt ligger i originalemballasjen"
-  },
-  {
-   "id": "2611-04",
-   "lang": "no",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "har gitt opp Movember-barten allerede etter en uke"
-  },
-  {
    "id": "2611-05",
-   "lang": "no",
    "pack": "original",
    "type": "regel",
    "spice": 1,
-   "text": "Mørketid: de neste 5 kortene må alle snakke nordnorsk. Den som ler, er busted"
-  },
-  {
-   "id": "2611-06",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "sendt en melding til en eks på Singles Day"
+   "text": "Mørketid: de neste 5 kortene må alle snakke nordnorsk. Den som ler, drikker 1"
   },
   {
    "id": "2611-10",
-   "lang": "no",
    "pack": "fotball",
    "type": "pekeleken",
    "spice": 1,
@@ -60,7 +32,6 @@
   },
   {
    "id": "2611-11",
-   "lang": "no",
    "pack": "fotball",
    "type": "drikk_om",
    "spice": 1,
@@ -68,23 +39,20 @@
   },
   {
    "id": "2611-12",
-   "lang": "no",
    "pack": "fotball",
    "type": "regel",
    "spice": 1,
-   "text": "VAR: de neste 5 kortene kan hvem som helst rope «VAR!» og kreve at forrige kort leses på nytt. Tar de feil, er de busted"
+   "text": "VAR: de neste 5 kortene kan hvem som helst rope «VAR!» og kreve at forrige kort leses på nytt. Tar de feil, drikker de 2"
   },
   {
    "id": "2611-13",
-   "lang": "no",
    "pack": "fotball",
    "type": "duell",
    "spice": 1,
-   "text": "{spiller} mot {spiller2}: gjør den beste målscoringsjubelen du har sett på TV. Bordet dømmer. Taperen er busted"
+   "text": "{spiller} mot {spiller2}: gjør den beste målscoringsjubelen du har sett på TV. Bordet dømmer. Taper tar 3"
   },
   {
    "id": "2611-14",
-   "lang": "no",
    "pack": "fotball",
    "type": "pekeleken",
    "spice": 1,
@@ -92,7 +60,6 @@
   },
   {
    "id": "2611-15",
-   "lang": "no",
    "pack": "fotball",
    "type": "sannhet",
    "spice": 1,
@@ -100,7 +67,6 @@
   },
   {
    "id": "2611-20",
-   "lang": "no",
    "pack": "sport",
    "type": "pekeleken",
    "spice": 1,
@@ -108,15 +74,20 @@
   },
   {
    "id": "2611-21",
-   "lang": "no",
    "pack": "sport",
    "type": "drikk_om",
    "spice": 1,
    "text": "sagt «nå begynner jeg å gå på ski» etter å ha sett Klæbo i OL"
   },
   {
+   "id": "2611-30",
+   "pack": "jul",
+   "type": "pekeleken",
+   "spice": 1,
+   "text": "ser på julekalenderen for barn helt alene"
+  },
+  {
    "id": "2611-31",
-   "lang": "no",
    "pack": "jul",
    "type": "drikk_om",
    "spice": 1,
@@ -124,7 +95,6 @@
   },
   {
    "id": "2611-32",
-   "lang": "no",
    "pack": "jul",
    "type": "pekeleken",
    "spice": 2,
@@ -132,7 +102,6 @@
   },
   {
    "id": "2611-33",
-   "lang": "no",
    "pack": "jul",
    "type": "sannhet",
    "spice": 1,
@@ -140,7 +109,6 @@
   },
   {
    "id": "2611-40",
-   "lang": "no",
    "pack": "reise",
    "type": "pekeleken",
    "spice": 1,
@@ -148,15 +116,20 @@
   },
   {
    "id": "2611-41",
-   "lang": "no",
    "pack": "reise",
    "type": "drikk_om",
    "spice": 1,
    "text": "kjøpt en Syden-tur bare fordi flybilletten kostet noen hundrelapper"
   },
   {
+   "id": "2611-42",
+   "pack": "reise",
+   "type": "duell",
+   "spice": 1,
+   "text": "{spiller} mot {spiller2}: nevn flest flyplasser dere har vært forsinket på, på 15 sekunder. Taper tar 3"
+  },
+  {
    "id": "2611-50",
-   "lang": "no",
    "pack": "hytta",
    "type": "pekeleken",
    "spice": 1,
@@ -164,15 +137,34 @@
   },
   {
    "id": "2611-51",
-   "lang": "no",
    "pack": "hytta",
    "type": "drikk_om",
    "spice": 1,
    "text": "kranglet om strømregningen på hytta"
   },
   {
+   "id": "2611-60",
+   "pack": "student",
+   "type": "pekeleken",
+   "spice": 1,
+   "text": "ville overlevd lengst på sovesal mens de venter på studentbolig"
+  },
+  {
+   "id": "2611-61",
+   "pack": "student",
+   "type": "drikk_om",
+   "spice": 1,
+   "text": "bodd et sted du ikke burde, bare for å slippe boligkøen"
+  },
+  {
+   "id": "2611-62",
+   "pack": "student",
+   "type": "navnekort",
+   "spice": 1,
+   "text": "{spiller}, hvem i rommet ville vært den verste romkameraten på sovesal? Den personen drikker 2"
+  },
+  {
    "id": "2611-70",
-   "lang": "no",
    "pack": "nach",
    "type": "pekeleken",
    "spice": 1,
@@ -180,7 +172,6 @@
   },
   {
    "id": "2611-71",
-   "lang": "no",
    "pack": "nach",
    "type": "drikk_om",
    "spice": 2,
@@ -188,7 +179,6 @@
   },
   {
    "id": "2611-80",
-   "lang": "no",
    "pack": "utdrikning",
    "type": "pekeleken",
    "spice": 1,
@@ -196,459 +186,266 @@
   },
   {
    "id": "2611-81",
-   "lang": "no",
    "pack": "utdrikning",
    "type": "navnekort",
    "spice": 1,
-   "text": "{spiller}, gi bruden eller brudgommen et VM-kallenavn. Liker ikke bordet det, er du busted"
+   "text": "{spiller}, gi bruden eller brudgommen et VM-kallenavn. Liker ikke bordet det, drikker du 2"
   },
   {
-   "id": "2611-Gno9",
+   "id": "2612-no1",
    "lang": "no",
    "pack": "original",
    "type": "drikk_om",
    "spice": 1,
-   "text": "allerede tatt fri på slippdagen 19. november «av helt andre grunner»"
+   "text": "åpnet alle lukene i adventskalenderen den første helga"
   },
   {
-   "id": "2611-Gno10",
+   "id": "2612-no2",
    "lang": "no",
    "pack": "original",
    "type": "drikk_om",
    "spice": 1,
-   "text": "sett GTA 6-traileren flere ganger enn du har ringt mora di i år"
+   "text": "angret på et Black Friday-kjøp før det i det hele tatt kom i posten"
   },
   {
-   "id": "2611-Gno11",
+   "id": "2612-no3",
    "lang": "no",
    "pack": "original",
    "type": "drikk_om",
    "spice": 2,
-   "text": "avlyst en date for å spille"
+   "text": "delt Wrapped-en din og håpet ingen så hva som egentlig lå på toppen"
   },
   {
-   "id": "2611-Gno12",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "kjøpt en TV eller konsoll «til hele husstanden» som egentlig bare var til deg"
-  },
-  {
-   "id": "2611-Gno13",
+   "id": "2612-no4",
    "lang": "no",
    "pack": "original",
    "type": "pekeleken",
    "spice": 1,
-   "text": "kommer til å forsvinne fra gruppechatten en hel uke etter 19. november"
+   "text": "har vært på tre julebord allerede og fortsatt har to igjen"
   },
   {
-   "id": "2611-Gno14",
+   "id": "2612-no5",
    "lang": "no",
    "pack": "original",
    "type": "pekeleken",
    "spice": 1,
-   "text": "parkerer verst i virkeligheten, men tror de er proff i GTA"
+   "text": "tenner adventslys og glemmer dem til røykvarsleren sier fra"
   },
   {
-   "id": "2611-Gno15",
-   "lang": "no",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "kommer til å si «bare ett oppdrag til» klokka elleve og fortsatt sitte der når det lysner"
-  },
-  {
-   "id": "2611-Gno16",
+   "id": "2612-no6",
    "lang": "no",
    "pack": "original",
    "type": "pekeleken",
    "spice": 2,
-   "text": "kommer til å være mer lei seg når de har fullført GTA 6 enn etter forrige brudd"
+   "text": "får en julebordsflørt som varer helt til januar"
   },
   {
-   "id": "2611-Gsv9",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "redan tagit ledigt på släppdagen 19 november ”av helt andra skäl”"
-  },
-  {
-   "id": "2611-Gsv10",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "sett GTA 6-trailern fler gånger än du har ringt din mamma i år"
-  },
-  {
-   "id": "2611-Gsv11",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "ställt in en dejt för att spela"
-  },
-  {
-   "id": "2611-Gsv12",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "köpt en tv eller konsol ”till hela hushållet” som egentligen bara var till dig"
-  },
-  {
-   "id": "2611-Gsv13",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "kommer att försvinna från gruppchatten en hel vecka efter 19 november"
-  },
-  {
-   "id": "2611-Gsv14",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "parkerar sämst i verkligheten men tror att hen är proffs i GTA"
-  },
-  {
-   "id": "2611-Gsv15",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "kommer att säga ”bara ett uppdrag till” klockan elva och fortfarande sitta där när det ljusnar"
-  },
-  {
-   "id": "2611-Gsv16",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "kommer att vara ledsnare när hen har klarat GTA 6 än efter sitt senaste uppbrott"
-  },
-  {
-   "id": "2611-Gda9",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "allerede taget fri på udgivelsesdagen den 19. november ”af helt andre grunde”"
-  },
-  {
-   "id": "2611-Gda10",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "set GTA 6-traileren flere gange, end du har ringet til din mor i år"
-  },
-  {
-   "id": "2611-Gda11",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "aflyst en date for at spille"
-  },
-  {
-   "id": "2611-Gda12",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "købt et tv eller en konsol ”til hele husstanden”, som egentlig kun var til dig"
-  },
-  {
-   "id": "2611-Gda13",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "kommer til at forsvinde fra gruppechatten en hel uge efter den 19. november"
-  },
-  {
-   "id": "2611-Gda14",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "parkerer værst i virkeligheden, men tror de er pro i GTA"
-  },
-  {
-   "id": "2611-Gda15",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "kommer til at sige ”bare én mission mere” klokken elleve og stadig sidde der, når det bliver lyst"
-  },
-  {
-   "id": "2611-Gda16",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "bliver mere ked af det, når de har gennemført GTA 6, end efter deres sidste brud"
-  },
-  {
-   "id": "2611-Gen9",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "already booked release day, 19 November, off for \"totally unrelated reasons\""
-  },
-  {
-   "id": "2611-Gen10",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "watched the GTA 6 trailer more times than you've rung your mum this year"
-  },
-  {
-   "id": "2611-Gen11",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "cancelled a date to stay in and play"
-  },
-  {
-   "id": "2611-Gen12",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "bought a TV or console \"for the whole household\" that was really just for you"
-  },
-  {
-   "id": "2611-Gen13",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "will vanish from the group chat for a whole week after 19 November"
-  },
-  {
-   "id": "2611-Gen14",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "parks worst in real life but thinks they're a pro at GTA"
-  },
-  {
-   "id": "2611-Gen15",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "will say \"just one more mission\" at 11pm and still be there when it gets light"
-  },
-  {
-   "id": "2611-Gen16",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "will be more gutted finishing GTA 6 than after their last break-up"
-  },
-  {
-   "id": "2611-Bno1",
+   "id": "2612-no7",
    "lang": "no",
    "pack": "original",
-   "type": "drikk_om",
+   "type": "sannhet",
    "spice": 1,
-   "text": "lagt noe i handlekurven på Black Friday bare fordi det sto «siste sjanse»"
+   "text": "{spiller}: hvilken sang på toppen av årets lytteliste skammer du deg mest over?"
   },
   {
-   "id": "2611-Jno1",
+   "id": "2612-no8",
    "lang": "no",
-   "pack": "jul",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "møtt svigerfamilien for første gang i jula og sagt noe du fortsatt tenker på"
-  },
-  {
-   "id": "2611-Jno2",
-   "lang": "no",
-   "pack": "jul",
-   "type": "pekeleken",
+   "pack": "original",
+   "type": "duell",
    "spice": 1,
-   "text": "kommer til å gi svigers en julegave med prislappen fortsatt på"
+   "text": "{spiller} mot {spiller2}: hvem har flest pakker på vei i posten akkurat nå? Vis appen. Flest taper og tar 3"
   },
   {
-   "id": "2611-Jno3",
-   "lang": "no",
-   "pack": "jul",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "kommer til å kalle svigerfaren «kompis» før desserten"
-  },
-  {
-   "id": "2611-Jno4",
-   "lang": "no",
-   "pack": "jul",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "gått fra et julebord med en annen enn den du kom med"
-  },
-  {
-   "id": "2611-Hno1",
-   "lang": "no",
-   "pack": "sport",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "har mest å si om dommeren under håndball-EM, men aldri har tatt i en håndball selv"
-  },
-  {
-   "id": "2611-Bsv1",
+   "id": "2612-sv1",
    "lang": "sv",
    "pack": "original",
    "type": "drikk_om",
    "spice": 1,
-   "text": "köpt något på Black Friday som du sedan sålt på Blocket"
+   "text": "öppnat alla luckor i adventskalendern första helgen"
   },
   {
-   "id": "2611-Jsv1",
+   "id": "2612-sv2",
    "lang": "sv",
-   "pack": "jul",
+   "pack": "original",
+   "type": "drikk_om",
+   "spice": 1,
+   "text": "ångrat ett Black Friday-köp innan det ens kom med posten"
+  },
+  {
+   "id": "2612-sv3",
+   "lang": "sv",
+   "pack": "original",
    "type": "drikk_om",
    "spice": 2,
-   "text": "träffat partnerns familj för första gången på julafton och sagt något du fortfarande tänker på"
+   "text": "delat din Wrapped och hoppats att ingen såg vad som egentligen låg i topp"
   },
   {
-   "id": "2611-Jsv2",
+   "id": "2612-sv4",
    "lang": "sv",
-   "pack": "jul",
+   "pack": "original",
    "type": "pekeleken",
    "spice": 1,
-   "text": "kommer att ge svärföräldrarna en julklapp med prislappen kvar"
+   "text": "har varit på tre julbord redan och har två kvar"
   },
   {
-   "id": "2611-Jsv3",
+   "id": "2612-sv5",
    "lang": "sv",
-   "pack": "jul",
-   "type": "drikk_om",
+   "pack": "original",
+   "type": "pekeleken",
+   "spice": 1,
+   "text": "sjunger med i luciatåget på tv men kan bara första versen"
+  },
+  {
+   "id": "2612-sv6",
+   "lang": "sv",
+   "pack": "original",
+   "type": "pekeleken",
    "spice": 2,
-   "text": "gått hem från julbordet med någon från en annan avdelning"
+   "text": "får en julbordsflirt som håller ända till januari"
   },
   {
-   "id": "2611-Jsv4",
+   "id": "2612-sv7",
    "lang": "sv",
-   "pack": "jul",
-   "type": "drikk_om",
+   "pack": "original",
+   "type": "sannhet",
    "spice": 1,
-   "text": "somnat under Kalle Anka på julafton"
+   "text": "{spiller}: vilken låt i toppen av årets lyssningslista skäms du mest över?"
   },
   {
-   "id": "2611-Hsv1",
+   "id": "2612-sv8",
    "lang": "sv",
-   "pack": "sport",
-   "type": "pekeleken",
+   "pack": "original",
+   "type": "duell",
    "spice": 1,
-   "text": "skriker högst åt tv:n under en handbollsmatch"
+   "text": "{spiller} mot {spiller2}: vem har flest paket på väg med posten just nu? Visa appen. Flest förlorar och tar 3"
   },
   {
-   "id": "2611-Bda1",
+   "id": "2612-da1",
    "lang": "da",
    "pack": "original",
    "type": "drikk_om",
    "spice": 1,
-   "text": "købt noget på Black Friday, du aldrig har pakket ud"
+   "text": "åbnet alle låger i julekalenderen den første weekend"
   },
   {
-   "id": "2611-Jda1",
+   "id": "2612-da2",
    "lang": "da",
-   "pack": "jul",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "ender i HR-mailen mandag efter julefrokosten"
-  },
-  {
-   "id": "2611-Jda2",
-   "lang": "da",
-   "pack": "jul",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "taget hjem fra julefrokosten med en fra en anden afdeling"
-  },
-  {
-   "id": "2611-Jda3",
-   "lang": "da",
-   "pack": "jul",
+   "pack": "original",
    "type": "drikk_om",
    "spice": 1,
-   "text": "spist risalamande kun for at finde mandlen"
+   "text": "fortrudt et Black Friday-køb, før det overhovedet kom med posten"
   },
   {
-   "id": "2611-Jda4",
+   "id": "2612-da3",
    "lang": "da",
-   "pack": "jul",
+   "pack": "original",
    "type": "drikk_om",
    "spice": 2,
-   "text": "mødt svigerfamilien første gang juleaften og sagt noget, du stadig tænker på"
+   "text": "delt din Wrapped og håbet, at ingen så, hvad der egentlig lå øverst"
   },
   {
-   "id": "2611-Hda1",
+   "id": "2612-da4",
    "lang": "da",
-   "pack": "sport",
+   "pack": "original",
    "type": "pekeleken",
    "spice": 1,
-   "text": "råber mest ad dommeren under en håndboldkamp"
+   "text": "har været til tre julefrokoster allerede og stadig har to tilbage"
   },
   {
-   "id": "2611-Ben1",
+   "id": "2612-da5",
+   "lang": "da",
+   "pack": "original",
+   "type": "pekeleken",
+   "spice": 1,
+   "text": "glemmer at slukke kalenderlyset, så det brænder tre dage ned på én aften"
+  },
+  {
+   "id": "2612-da6",
+   "lang": "da",
+   "pack": "original",
+   "type": "pekeleken",
+   "spice": 2,
+   "text": "får en julefrokostflirt, der holder helt til januar"
+  },
+  {
+   "id": "2612-da7",
+   "lang": "da",
+   "pack": "original",
+   "type": "sannhet",
+   "spice": 1,
+   "text": "{spiller}: hvilken sang øverst på årets lytteliste skammer du dig mest over?"
+  },
+  {
+   "id": "2612-da8",
+   "lang": "da",
+   "pack": "original",
+   "type": "duell",
+   "spice": 1,
+   "text": "{spiller} mod {spiller2}: hvem har flest pakker på vej med posten lige nu? Vis appen. Flest taber og tager 3"
+  },
+  {
+   "id": "2612-en1",
    "lang": "en",
    "pack": "original",
    "type": "drikk_om",
    "spice": 1,
-   "text": "bought something on Black Friday that's still in the box"
+   "text": "opened every door on your advent calendar in the first weekend"
   },
   {
-   "id": "2611-Jen1",
+   "id": "2612-en2",
    "lang": "en",
-   "pack": "jul",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "left the office Christmas do with someone from a different department"
-  },
-  {
-   "id": "2611-Jen2",
-   "lang": "en",
-   "pack": "jul",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "met a partner's parents for the first time on Christmas Day and said something you still think about"
-  },
-  {
-   "id": "2611-Jen3",
-   "lang": "en",
-   "pack": "jul",
+   "pack": "original",
    "type": "drikk_om",
    "spice": 1,
-   "text": "pretended to love a Secret Santa present that still had the price on"
+   "text": "regretted a Black Friday buy before it even arrived"
   },
   {
-   "id": "2611-Jen4",
+   "id": "2612-en3",
+   "lang": "en",
+   "pack": "original",
+   "type": "drikk_om",
+   "spice": 2,
+   "text": "shared your Wrapped and hoped nobody noticed what was really at the top"
+  },
+  {
+   "id": "2612-en4",
    "lang": "en",
    "pack": "original",
    "type": "pekeleken",
    "spice": 1,
-   "text": "would get sent home before the party even started"
+   "text": "has been to three Christmas dos already and still has two to go"
   },
   {
-   "id": "2611-Jen5",
+   "id": "2612-en5",
    "lang": "en",
-   "pack": "jul",
+   "pack": "original",
+   "type": "pekeleken",
+   "spice": 1,
+   "text": "will wear a Christmas jumper every single day of December"
+  },
+  {
+   "id": "2612-en6",
+   "lang": "en",
+   "pack": "original",
    "type": "pekeleken",
    "spice": 2,
-   "text": "will end up in the group chat screenshots on Monday after the Christmas do"
+   "text": "will have a work do fling that lasts all the way to January"
+  },
+  {
+   "id": "2612-en7",
+   "lang": "en",
+   "pack": "original",
+   "type": "sannhet",
+   "spice": 1,
+   "text": "{spiller}: which song at the top of your listening stats this year are you most embarrassed about?"
+  },
+  {
+   "id": "2612-en8",
+   "lang": "en",
+   "pack": "original",
+   "type": "duell",
+   "spice": 1,
+   "text": "{spiller} vs {spiller2}: who has more parcels on the way right now? Show the app. Most loses and takes 3"
   }
  ]
 }
