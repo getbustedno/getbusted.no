@@ -1,1032 +1,1392 @@
 {
- "title": "Desember 2026 og januar 2027",
- "updated": "2026-12-09",
- "cards": [
-  {
-   "id": "2611-01",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "fortsatt snakker om VM-sommeren som om de spilte selv",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-02",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "ropt «GOOOL!» i en situasjon som ikke hadde noe med fotball å gjøre",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-05",
-   "pack": "original",
-   "type": "regel",
-   "spice": 1,
-   "text": "Mørketid: de neste 5 kortene må alle snakke nordnorsk. Den som ler, drikker 1",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-10",
-   "pack": "fotball",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "fortsatt ikke har kommet over at Norge røk mot England i kvartfinalen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-11",
-   "pack": "fotball",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "felt en tåre av en fotballkamp i sommer",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-12",
-   "pack": "fotball",
-   "type": "regel",
-   "spice": 1,
-   "text": "VAR: de neste 5 kortene kan hvem som helst rope «VAR!» og kreve at forrige kort leses på nytt. Tar de feil, drikker de 2",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-13",
-   "pack": "fotball",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: gjør den beste målscoringsjubelen du har sett på TV. Bordet dømmer. Taper tar 3",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-14",
-   "pack": "fotball",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "plutselig heier på Glimt bare fordi de leder serien",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-15",
-   "pack": "fotball",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvor mange timer VM-fotball så du i sommer, helt ærlig?",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-20",
-   "pack": "sport",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "ville tatt seks OL-gull i å ligge på sofaen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-21",
-   "pack": "sport",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "sagt «nå begynner jeg å gå på ski» etter å ha sett Klæbo i OL",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-30",
-   "pack": "jul",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "ser på julekalenderen for barn helt alene",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-31",
-   "pack": "jul",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "kjøpt julegaver på Black Friday og beholdt dem selv",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-32",
-   "pack": "jul",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "ender opp med å klemme sjefen på julebordet i år",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-33",
-   "pack": "jul",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvor mye har du brukt på julegaver før advent i år?",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-40",
-   "pack": "reise",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "får flyet kansellert og havner på en helt annen strand enn planlagt",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-41",
-   "pack": "reise",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "kjøpt en Syden-tur bare fordi flybilletten kostet noen hundrelapper",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-42",
-   "pack": "reise",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: nevn flest flyplasser dere har vært forsinket på, på 15 sekunder. Taper tar 3",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-50",
-   "pack": "hytta",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "skrur opp alle ovnene på hytta og lar noen andre betale strømmen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-51",
-   "pack": "hytta",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "kranglet om strømregningen på hytta",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-60",
-   "pack": "student",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "ville overlevd lengst på sovesal mens de venter på studentbolig",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-61",
-   "pack": "student",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "bodd et sted du ikke burde, bare for å slippe boligkøen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-62",
-   "pack": "student",
-   "type": "navnekort",
-   "spice": 1,
-   "text": "{spiller}, hvem i rommet ville vært den verste romkameraten på sovesal? Den personen drikker 2",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-70",
-   "pack": "nach",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "fortsatt setter på 2016-låter på nachet som om det er i år",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-71",
-   "pack": "nach",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "sett VM-reprise klokka fire om natta på et nachspiel",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-80",
-   "pack": "utdrikning",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "ville tvunget utdrikningsgjengen til å se Norge-England på nytt",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2611-81",
-   "pack": "utdrikning",
-   "type": "navnekort",
-   "spice": 1,
-   "text": "{spiller}, gi bruden eller brudgommen et VM-kallenavn. Liker ikke bordet det, drikker du 2",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no1",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "åpnet alle lukene i adventskalenderen den første helga",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no2",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "angret på et Black Friday-kjøp før det i det hele tatt kom i posten",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no3",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "delt Wrapped-en din og håpet ingen så hva som egentlig lå på toppen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no4",
-   "lang": "no",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "har vært på tre julebord allerede og fortsatt har to igjen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no5",
-   "lang": "no",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "tenner adventslys og glemmer dem til røykvarsleren sier fra",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no6",
-   "lang": "no",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "får en julebordsflørt som varer helt til januar",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no7",
-   "lang": "no",
-   "pack": "original",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvilken sang på toppen av årets lytteliste skammer du deg mest over?",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-no8",
-   "lang": "no",
-   "pack": "original",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: hvem har flest pakker på vei i posten akkurat nå? Vis appen. Flest taper og tar 3",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv1",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "öppnat alla luckor i adventskalendern första helgen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv2",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "ångrat ett Black Friday-köp innan det ens kom med posten",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv3",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "delat din Wrapped och hoppats att ingen såg vad som egentligen låg i topp",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv4",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "har varit på tre julbord redan och har två kvar",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv5",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "sjunger med i luciatåget på tv men kan bara första versen",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv6",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "får en julbordsflirt som håller ända till januari",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv7",
-   "lang": "sv",
-   "pack": "original",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: vilken låt i toppen av årets lyssningslista skäms du mest över?",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-sv8",
-   "lang": "sv",
-   "pack": "original",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: vem har flest paket på väg med posten just nu? Visa appen. Flest förlorar och tar 3",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da1",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "åbnet alle låger i julekalenderen den første weekend",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da2",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "fortrudt et Black Friday-køb, før det overhovedet kom med posten",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da3",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "delt din Wrapped og håbet, at ingen så, hvad der egentlig lå øverst",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da4",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "har været til tre julefrokoster allerede og stadig har to tilbage",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da5",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "glemmer at slukke kalenderlyset, så det brænder tre dage ned på én aften",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da6",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "får en julefrokostflirt, der holder helt til januar",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da7",
-   "lang": "da",
-   "pack": "original",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvilken sang øverst på årets lytteliste skammer du dig mest over?",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-da8",
-   "lang": "da",
-   "pack": "original",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mod {spiller2}: hvem har flest pakker på vej med posten lige nu? Vis appen. Flest taber og tager 3",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en1",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "opened every door on your advent calendar in the first weekend",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en2",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "regretted a Black Friday buy before it even arrived",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en3",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 2,
-   "text": "shared your Wrapped and hoped nobody noticed what was really at the top",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en4",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "has been to three Christmas dos already and still has two to go",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en5",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "will wear a Christmas jumper every single day of December",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en6",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "will have a work do fling that lasts all the way to January",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en7",
-   "lang": "en",
-   "pack": "original",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: which song at the top of your listening stats this year are you most embarrassed about?",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2612-en8",
-   "lang": "en",
-   "pack": "original",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} vs {spiller2}: who has more parcels on the way right now? Show the app. Most loses and takes 3",
-   "to": "2026-12-31"
-  },
-  {
-   "id": "2701-01",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "meldt deg inn på treningssenter i januar og bare vært der for å ta speilbilde",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-02",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "sagt «jeg er helt blakk» og bestilt mat to dager senere",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-03",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "lagt ut et nyttårsforsett og brutt det før 5. januar",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-04",
-   "lang": "no",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "gir opp nyttårsforsettet først",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-05",
-   "lang": "no",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "sovner først på sofaen en fredag i januar",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-06",
-   "lang": "no",
-   "pack": "original",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvilket nyttårsforsett har du allerede brutt, og hvor lenge holdt det?",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-07",
-   "lang": "no",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "sett en hel serie i romjula og ikke husker hvordan den sluttet",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-08",
-   "lang": "no",
-   "pack": "hytta",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "måkt deg inn til hytta i januar og brukt første time på å finne nøkkelen i snøen",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-09",
-   "lang": "no",
-   "pack": "hytta",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "fryser mest på vei fra bilen til hytta",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-10",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "köpt årskort på gymmet i januari och varit där en gång",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-11",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "säger «nu börjar jag på måndag» varje måndag",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-12",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "handlat på mellandagsrean och ångrat dig direkt",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-13",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "räknat dagarna till lönehelgen sedan 2 januari",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-14",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "somnar först i soffan en fredag i januari",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-15",
-   "lang": "sv",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "fortfarande har granen uppe i februari",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-16",
-   "lang": "sv",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "lagt ut ett nyårslöfte och brutit det innan trettondagen",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-17",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "joined a gym on 1 January and only gone for the sauna",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-18",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "said «I'm skint» and ordered a takeaway two days later",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-19",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "is still eating Christmas chocolate for breakfast",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-20",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "cancelled plans to stay on the sofa in January",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-21",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "says «new week, new me» every Monday",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-22",
-   "lang": "en",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "bought something in the Boxing Day sales and regretted it by the 27th",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-23",
-   "lang": "en",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "has already given up on their New Year's resolution",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-24",
-   "lang": "no",
-   "pack": "fotball",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "får abstinenser når Eliteserien har vinterpause og begynner å se treningskamper fra Spania",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-25",
-   "lang": "no",
-   "pack": "fotball",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvilken av januarsigneringene til laget ditt har du allerede bestemt deg for at er en flopp? Nekter du: ta 2",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-26",
-   "lang": "no",
-   "pack": "fotball",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "oppdaterer overgangsrykter oftere enn de svarer på meldinger i januar",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-27",
-   "lang": "no",
-   "pack": "fotball",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "lovet deg selv Hvit januar og brutt det fordi laget ditt tapte",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-28",
-   "lang": "no",
-   "pack": "sport",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "ropt «sjumeter!» til TV-en under håndball-VM uten å være helt sikker på hva det betyr",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-29",
-   "lang": "no",
-   "pack": "sport",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "er håndballekspert hele januar og har glemt hele sporten i februar",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-30",
-   "lang": "no",
-   "pack": "sport",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "går i lysløypa i minus femten og legger ut temperaturen før de legger ut turen",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-31",
-   "lang": "no",
-   "pack": "sport",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: dere er håndballkeepere. Leseren kaster en kork mot hver av dere tre ganger. Flest redninger vinner, taper tar 3",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-32",
-   "lang": "no",
-   "pack": "reise",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "har en gruppechat som heter «Sommer 2027» som ingen har skrevet i siden 3. januar",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-33",
-   "lang": "no",
-   "pack": "reise",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "booket sommerferie i januar fordi det var tilbud, uten å spørre om noen ville bli med",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-34",
-   "lang": "no",
-   "pack": "reise",
-   "type": "navnekort",
-   "spice": 1,
-   "text": "{spiller}, du er reiseleder for gjengens sommertur. Velg reisemål og hvem som må sove på enkeltrom alene, og hvorfor. Protesterer den personen, drikker du 2",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-35",
-   "lang": "no",
-   "pack": "reise",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "sittet fast på Gardermoen i timevis fordi flyet måtte avises",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-36",
-   "lang": "no",
-   "pack": "student",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "brukt opp januar-utbetalingen fra Lånekassen før februar",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-37",
-   "lang": "no",
-   "pack": "student",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "sier «nå leser jeg fra dag én» hvert semester og finner lesesalen først i april",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-38",
-   "lang": "no",
-   "pack": "student",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvilken karakter fra høstens eksamen har du ikke fortalt hjemme? Nekter du: ta 2",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-39",
-   "lang": "no",
-   "pack": "student",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: ring mamma (på liksom) og forklar på tre setninger hvorfor dere trenger 2000 kroner før stipendet kommer. Mest overbevisende vinner, taper tar 3",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-40",
-   "lang": "no",
-   "pack": "nach",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "blitt på et nachspiel bare fordi det var for kaldt til å gå hjem",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-41",
-   "lang": "no",
-   "pack": "nach",
-   "type": "sannhet",
-   "spice": 2,
-   "text": "{spiller}: hvem sendte du «godt nytt år» til klokka fire på et nach, og fikk du svar? Nekter du: ta 3",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-42",
-   "lang": "no",
-   "pack": "nach",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "dukket opp på nach midt i Hvit januar og påstått at boksen var alkoholfri",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-43",
-   "lang": "no",
-   "pack": "nach",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "ender med å gå hjem fra nach på blankis i joggesko",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-44",
-   "lang": "no",
-   "pack": "utdrikning",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "har dempet utdrikningschatten siden januar og fortsatt svarer «høres gøy ut!»",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-45",
-   "lang": "no",
-   "pack": "utdrikning",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvilket løfte har du gitt den som skal gifte seg, som du allerede vet du ikke holder? Nekter du: ta 2",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-46",
-   "lang": "no",
-   "pack": "utdrikning",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "begynt på en diett før et bryllup og brutt den på utdrikningslaget",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-47",
-   "lang": "no",
-   "pack": "utdrikning",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: bryllupet er etter en lang januar og budsjettet er tomt. Foreslå den billigste bryllupsmenyen. Bordet stemmer, taper tar 3",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-48",
-   "lang": "no",
-   "pack": "gullalder",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "lar juletreet stå så lenge at barnebarna spør om det er påskepynt",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-49",
-   "lang": "no",
-   "pack": "gullalder",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "måkt hele innkjørselen rett før brøytebilen kom og måtte måke på nytt",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-50",
-   "lang": "no",
-   "pack": "gullalder",
-   "type": "duell",
-   "spice": 1,
-   "text": "{spiller} mot {spiller2}: les høyt et innlegg til velforeningens Facebook-gruppe om naboen som ikke har måkt fortauet. Sintest vinner, taper tar 3",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-51",
-   "lang": "no",
-   "pack": "gullalder",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "lagt ut et bilde av strømregningen i en Facebook-gruppe",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-52",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "byttet en julegave og brugt tilgodebeviset på noget til dig selv",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-53",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "lever af rugbrød med leverpostej fra 5. januar til lønningsdag",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-54",
-   "lang": "da",
-   "pack": "original",
-   "type": "sannhet",
-   "spice": 1,
-   "text": "{spiller}: hvilken julegave har du byttet uden at sige det til den, der gav dig den? Svar eller drik 2",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-55",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 2,
-   "text": "har matchet med den samme person på datingappen tre januarer i træk",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-56",
-   "lang": "da",
-   "pack": "original",
-   "type": "pekeleken",
-   "spice": 1,
-   "text": "råber ad dommeren under håndbold-VM, som om de selv har spillet på landsholdet",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-57",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "lovet dig selv tør januar og brudt det ved den første fredagsbar",
-   "from": "2027-01-01"
-  },
-  {
-   "id": "2701-58",
-   "lang": "da",
-   "pack": "original",
-   "type": "drikk_om",
-   "spice": 1,
-   "text": "cyklet hjem i slud og set ud, som om du var faldet i havnen",
-   "from": "2027-01-01"
-  }
- ]
+"title": "Desember 2026 og januar 2027 (Ny januar)",
+"updated": "2026-12-20",
+"cards": [
+{
+"id": "2611-01",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "fortsatt snakker om VM-sommeren som om de spilte selv",
+"to": "2026-12-31"
+},
+{
+"id": "2611-02",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "ropt «GOOOL!» i en situasjon som ikke hadde noe med fotball å gjøre",
+"to": "2026-12-31"
+},
+{
+"id": "2611-05",
+"pack": "original",
+"type": "regel",
+"spice": 1,
+"text": "Mørketid: de neste 5 kortene må alle snakke nordnorsk. Den som ler, drikker 1",
+"to": "2026-12-31"
+},
+{
+"id": "2611-10",
+"pack": "fotball",
+"type": "pekeleken",
+"spice": 1,
+"text": "fortsatt ikke har kommet over at Norge røk mot England i kvartfinalen",
+"to": "2026-12-31"
+},
+{
+"id": "2611-11",
+"pack": "fotball",
+"type": "drikk_om",
+"spice": 1,
+"text": "felt en tåre av en fotballkamp i sommer",
+"to": "2026-12-31"
+},
+{
+"id": "2611-12",
+"pack": "fotball",
+"type": "regel",
+"spice": 1,
+"text": "VAR: de neste 5 kortene kan hvem som helst rope «VAR!» og kreve at forrige kort leses på nytt. Tar de feil, drikker de 2",
+"to": "2026-12-31"
+},
+{
+"id": "2611-13",
+"pack": "fotball",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: gjør den beste målscoringsjubelen du har sett på TV. Bordet dømmer. Taper tar 3",
+"to": "2026-12-31"
+},
+{
+"id": "2611-14",
+"pack": "fotball",
+"type": "pekeleken",
+"spice": 1,
+"text": "plutselig heier på Glimt bare fordi de leder serien",
+"to": "2026-12-31"
+},
+{
+"id": "2611-15",
+"pack": "fotball",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvor mange timer VM-fotball så du i sommer, helt ærlig?",
+"to": "2026-12-31"
+},
+{
+"id": "2611-20",
+"pack": "sport",
+"type": "pekeleken",
+"spice": 1,
+"text": "ville tatt seks OL-gull i å ligge på sofaen",
+"to": "2026-12-31"
+},
+{
+"id": "2611-21",
+"pack": "sport",
+"type": "drikk_om",
+"spice": 1,
+"text": "sagt «nå begynner jeg å gå på ski» etter å ha sett Klæbo i OL",
+"to": "2026-12-31"
+},
+{
+"id": "2611-30",
+"pack": "jul",
+"type": "pekeleken",
+"spice": 1,
+"text": "ser på julekalenderen for barn helt alene",
+"to": "2026-12-31"
+},
+{
+"id": "2611-31",
+"pack": "jul",
+"type": "drikk_om",
+"spice": 1,
+"text": "kjøpt julegaver på Black Friday og beholdt dem selv",
+"to": "2026-12-31"
+},
+{
+"id": "2611-32",
+"pack": "jul",
+"type": "pekeleken",
+"spice": 2,
+"text": "ender opp med å klemme sjefen på julebordet i år",
+"to": "2026-12-31"
+},
+{
+"id": "2611-33",
+"pack": "jul",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvor mye har du brukt på julegaver før advent i år?",
+"to": "2026-12-31"
+},
+{
+"id": "2611-40",
+"pack": "reise",
+"type": "pekeleken",
+"spice": 1,
+"text": "får flyet kansellert og havner på en helt annen strand enn planlagt",
+"to": "2026-12-31"
+},
+{
+"id": "2611-41",
+"pack": "reise",
+"type": "drikk_om",
+"spice": 1,
+"text": "kjøpt en Syden-tur bare fordi flybilletten kostet noen hundrelapper",
+"to": "2026-12-31"
+},
+{
+"id": "2611-42",
+"pack": "reise",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: nevn flest flyplasser dere har vært forsinket på, på 15 sekunder. Taper tar 3",
+"to": "2026-12-31"
+},
+{
+"id": "2611-50",
+"pack": "hytta",
+"type": "pekeleken",
+"spice": 1,
+"text": "skrur opp alle ovnene på hytta og lar noen andre betale strømmen",
+"to": "2026-12-31"
+},
+{
+"id": "2611-51",
+"pack": "hytta",
+"type": "drikk_om",
+"spice": 1,
+"text": "kranglet om strømregningen på hytta",
+"to": "2026-12-31"
+},
+{
+"id": "2611-60",
+"pack": "student",
+"type": "pekeleken",
+"spice": 1,
+"text": "ville overlevd lengst på sovesal mens de venter på studentbolig",
+"to": "2026-12-31"
+},
+{
+"id": "2611-61",
+"pack": "student",
+"type": "drikk_om",
+"spice": 1,
+"text": "bodd et sted du ikke burde, bare for å slippe boligkøen",
+"to": "2026-12-31"
+},
+{
+"id": "2611-62",
+"pack": "student",
+"type": "navnekort",
+"spice": 1,
+"text": "{spiller}, hvem i rommet ville vært den verste romkameraten på sovesal? Den personen drikker 2",
+"to": "2026-12-31"
+},
+{
+"id": "2611-70",
+"pack": "nach",
+"type": "pekeleken",
+"spice": 1,
+"text": "fortsatt setter på 2016-låter på nachet som om det er i år",
+"to": "2026-12-31"
+},
+{
+"id": "2611-71",
+"pack": "nach",
+"type": "drikk_om",
+"spice": 2,
+"text": "sett VM-reprise klokka fire om natta på et nachspiel",
+"to": "2026-12-31"
+},
+{
+"id": "2611-80",
+"pack": "utdrikning",
+"type": "pekeleken",
+"spice": 1,
+"text": "ville tvunget utdrikningsgjengen til å se Norge-England på nytt",
+"to": "2026-12-31"
+},
+{
+"id": "2611-81",
+"pack": "utdrikning",
+"type": "navnekort",
+"spice": 1,
+"text": "{spiller}, gi bruden eller brudgommen et VM-kallenavn. Liker ikke bordet det, drikker du 2",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no1",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "åpnet alle lukene i adventskalenderen den første helga",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no2",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "angret på et Black Friday-kjøp før det i det hele tatt kom i posten",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no3",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 2,
+"text": "delt Wrapped-en din og håpet ingen så hva som egentlig lå på toppen",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no4",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "har vært på tre julebord allerede og fortsatt har to igjen",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no5",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "tenner adventslys og glemmer dem til røykvarsleren sier fra",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no6",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 2,
+"text": "får en julebordsflørt som varer helt til januar",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no7",
+"lang": "no",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvilken sang på toppen av årets lytteliste skammer du deg mest over?",
+"to": "2026-12-31"
+},
+{
+"id": "2612-no8",
+"lang": "no",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: hvem har flest pakker på vei i posten akkurat nå? Vis appen. Flest taper og tar 3",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv1",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "öppnat alla luckor i adventskalendern första helgen",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv2",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "ångrat ett Black Friday-köp innan det ens kom med posten",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv3",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 2,
+"text": "delat din Wrapped och hoppats att ingen såg vad som egentligen låg i topp",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv4",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "har varit på tre julbord redan och har två kvar",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv5",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "sjunger med i luciatåget på tv men kan bara första versen",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv6",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 2,
+"text": "får en julbordsflirt som håller ända till januari",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv7",
+"lang": "sv",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: vilken låt i toppen av årets lyssningslista skäms du mest över?",
+"to": "2026-12-31"
+},
+{
+"id": "2612-sv8",
+"lang": "sv",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: vem har flest paket på väg med posten just nu? Visa appen. Flest förlorar och tar 3",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da1",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "åbnet alle låger i julekalenderen den første weekend",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da2",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "fortrudt et Black Friday-køb, før det overhovedet kom med posten",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da3",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 2,
+"text": "delt din Wrapped og håbet, at ingen så, hvad der egentlig lå øverst",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da4",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "har været til tre julefrokoster allerede og stadig har to tilbage",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da5",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "glemmer at slukke kalenderlyset, så det brænder tre dage ned på én aften",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da6",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 2,
+"text": "får en julefrokostflirt, der holder helt til januar",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da7",
+"lang": "da",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvilken sang øverst på årets lytteliste skammer du dig mest over?",
+"to": "2026-12-31"
+},
+{
+"id": "2612-da8",
+"lang": "da",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mod {spiller2}: hvem har flest pakker på vej med posten lige nu? Vis appen. Flest taber og tager 3",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en1",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "opened every door on your advent calendar in the first weekend",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en2",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "regretted a Black Friday buy before it even arrived",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en3",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 2,
+"text": "shared your Wrapped and hoped nobody noticed what was really at the top",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en4",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "has been to three Christmas dos already and still has two to go",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en5",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "will wear a Christmas jumper every single day of December",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en6",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 2,
+"text": "will have a work do fling that lasts all the way to January",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en7",
+"lang": "en",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: which song at the top of your listening stats this year are you most embarrassed about?",
+"to": "2026-12-31"
+},
+{
+"id": "2612-en8",
+"lang": "en",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} vs {spiller2}: who has more parcels on the way right now? Show the app. Most loses and takes 3",
+"to": "2026-12-31"
+},
+{
+"id": "2701-01",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "meldt deg inn på treningssenter i januar og bare vært der for å ta speilbilde",
+"from": "2027-01-01"
+},
+{
+"id": "2701-02",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "sagt «jeg er helt blakk» og bestilt mat to dager senere",
+"from": "2027-01-01"
+},
+{
+"id": "2701-03",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "lagt ut et nyttårsforsett og brutt det før 5. januar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-04",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "gir opp nyttårsforsettet først",
+"from": "2027-01-01"
+},
+{
+"id": "2701-05",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "sovner først på sofaen en fredag i januar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-06",
+"lang": "no",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvilket nyttårsforsett har du allerede brutt, og hvor lenge holdt det?",
+"from": "2027-01-01"
+},
+{
+"id": "2701-07",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "sett en hel serie i romjula og ikke husker hvordan den sluttet",
+"from": "2027-01-01"
+},
+{
+"id": "2701-08",
+"lang": "no",
+"pack": "hytta",
+"type": "drikk_om",
+"spice": 1,
+"text": "måkt deg inn til hytta i januar og brukt første time på å finne nøkkelen i snøen",
+"from": "2027-01-01"
+},
+{
+"id": "2701-09",
+"lang": "no",
+"pack": "hytta",
+"type": "pekeleken",
+"spice": 1,
+"text": "fryser mest på vei fra bilen til hytta",
+"from": "2027-01-01"
+},
+{
+"id": "2701-10",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "köpt årskort på gymmet i januari och varit där en gång",
+"from": "2027-01-01"
+},
+{
+"id": "2701-11",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "säger «nu börjar jag på måndag» varje måndag",
+"from": "2027-01-01"
+},
+{
+"id": "2701-12",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "handlat på mellandagsrean och ångrat dig direkt",
+"from": "2027-01-01"
+},
+{
+"id": "2701-13",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "räknat dagarna till lönehelgen sedan 2 januari",
+"from": "2027-01-01"
+},
+{
+"id": "2701-14",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "somnar först i soffan en fredag i januari",
+"from": "2027-01-01"
+},
+{
+"id": "2701-15",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "fortfarande har granen uppe i februari",
+"from": "2027-01-01"
+},
+{
+"id": "2701-16",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "lagt ut ett nyårslöfte och brutit det innan trettondagen",
+"from": "2027-01-01"
+},
+{
+"id": "2701-17",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "joined a gym on 1 January and only gone for the sauna",
+"from": "2027-01-01"
+},
+{
+"id": "2701-18",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "said «I'm skint» and ordered a takeaway two days later",
+"from": "2027-01-01"
+},
+{
+"id": "2701-19",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "is still eating Christmas chocolate for breakfast",
+"from": "2027-01-01"
+},
+{
+"id": "2701-20",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "cancelled plans to stay on the sofa in January",
+"from": "2027-01-01"
+},
+{
+"id": "2701-21",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "says «new week, new me» every Monday",
+"from": "2027-01-01"
+},
+{
+"id": "2701-22",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "bought something in the Boxing Day sales and regretted it by the 27th",
+"from": "2027-01-01"
+},
+{
+"id": "2701-23",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "has already given up on their New Year's resolution",
+"from": "2027-01-01"
+},
+{
+"id": "2701-24",
+"lang": "no",
+"pack": "fotball",
+"type": "pekeleken",
+"spice": 1,
+"text": "får abstinenser når Eliteserien har vinterpause og begynner å se treningskamper fra Spania",
+"from": "2027-01-01"
+},
+{
+"id": "2701-25",
+"lang": "no",
+"pack": "fotball",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvilken av januarsigneringene til laget ditt har du allerede bestemt deg for at er en flopp? Nekter du: ta 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-26",
+"lang": "no",
+"pack": "fotball",
+"type": "pekeleken",
+"spice": 1,
+"text": "oppdaterer overgangsrykter oftere enn de svarer på meldinger i januar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-27",
+"lang": "no",
+"pack": "fotball",
+"type": "drikk_om",
+"spice": 1,
+"text": "lovet deg selv Hvit januar og brutt det fordi laget ditt tapte",
+"from": "2027-01-01"
+},
+{
+"id": "2701-28",
+"lang": "no",
+"pack": "sport",
+"type": "drikk_om",
+"spice": 1,
+"text": "ropt «sjumeter!» til TV-en under håndball-VM uten å være helt sikker på hva det betyr",
+"from": "2027-01-01"
+},
+{
+"id": "2701-29",
+"lang": "no",
+"pack": "sport",
+"type": "pekeleken",
+"spice": 1,
+"text": "er håndballekspert hele januar og har glemt hele sporten i februar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-30",
+"lang": "no",
+"pack": "sport",
+"type": "pekeleken",
+"spice": 1,
+"text": "går i lysløypa i minus femten og legger ut temperaturen før de legger ut turen",
+"from": "2027-01-01"
+},
+{
+"id": "2701-31",
+"lang": "no",
+"pack": "sport",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: dere er håndballkeepere. Leseren kaster en kork mot hver av dere tre ganger. Flest redninger vinner, taper tar 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-32",
+"lang": "no",
+"pack": "reise",
+"type": "pekeleken",
+"spice": 1,
+"text": "har en gruppechat som heter «Sommer 2027» som ingen har skrevet i siden 3. januar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-33",
+"lang": "no",
+"pack": "reise",
+"type": "drikk_om",
+"spice": 1,
+"text": "booket sommerferie i januar fordi det var tilbud, uten å spørre om noen ville bli med",
+"from": "2027-01-01"
+},
+{
+"id": "2701-34",
+"lang": "no",
+"pack": "reise",
+"type": "navnekort",
+"spice": 1,
+"text": "{spiller}, du er reiseleder for gjengens sommertur. Velg reisemål og hvem som må sove på enkeltrom alene, og hvorfor. Protesterer den personen, drikker du 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-35",
+"lang": "no",
+"pack": "reise",
+"type": "drikk_om",
+"spice": 1,
+"text": "sittet fast på Gardermoen i timevis fordi flyet måtte avises",
+"from": "2027-01-01"
+},
+{
+"id": "2701-36",
+"lang": "no",
+"pack": "student",
+"type": "drikk_om",
+"spice": 1,
+"text": "brukt opp januar-utbetalingen fra Lånekassen før februar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-37",
+"lang": "no",
+"pack": "student",
+"type": "pekeleken",
+"spice": 1,
+"text": "sier «nå leser jeg fra dag én» hvert semester og finner lesesalen først i april",
+"from": "2027-01-01"
+},
+{
+"id": "2701-38",
+"lang": "no",
+"pack": "student",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvilken karakter fra høstens eksamen har du ikke fortalt hjemme? Nekter du: ta 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-39",
+"lang": "no",
+"pack": "student",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: ring mamma (på liksom) og forklar på tre setninger hvorfor dere trenger 2000 kroner før stipendet kommer. Mest overbevisende vinner, taper tar 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-40",
+"lang": "no",
+"pack": "nach",
+"type": "drikk_om",
+"spice": 1,
+"text": "blitt på et nachspiel bare fordi det var for kaldt til å gå hjem",
+"from": "2027-01-01"
+},
+{
+"id": "2701-41",
+"lang": "no",
+"pack": "nach",
+"type": "sannhet",
+"spice": 2,
+"text": "{spiller}: hvem sendte du «godt nytt år» til klokka fire på et nach, og fikk du svar? Nekter du: ta 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-42",
+"lang": "no",
+"pack": "nach",
+"type": "drikk_om",
+"spice": 1,
+"text": "dukket opp på nach midt i Hvit januar og påstått at boksen var alkoholfri",
+"from": "2027-01-01"
+},
+{
+"id": "2701-43",
+"lang": "no",
+"pack": "nach",
+"type": "pekeleken",
+"spice": 1,
+"text": "ender med å gå hjem fra nach på blankis i joggesko",
+"from": "2027-01-01"
+},
+{
+"id": "2701-44",
+"lang": "no",
+"pack": "utdrikning",
+"type": "pekeleken",
+"spice": 1,
+"text": "har dempet utdrikningschatten siden januar og fortsatt svarer «høres gøy ut!»",
+"from": "2027-01-01"
+},
+{
+"id": "2701-45",
+"lang": "no",
+"pack": "utdrikning",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvilket løfte har du gitt den som skal gifte seg, som du allerede vet du ikke holder? Nekter du: ta 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-46",
+"lang": "no",
+"pack": "utdrikning",
+"type": "drikk_om",
+"spice": 1,
+"text": "begynt på en diett før et bryllup og brutt den på utdrikningslaget",
+"from": "2027-01-01"
+},
+{
+"id": "2701-47",
+"lang": "no",
+"pack": "utdrikning",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: bryllupet er etter en lang januar og budsjettet er tomt. Foreslå den billigste bryllupsmenyen. Bordet stemmer, taper tar 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-48",
+"lang": "no",
+"pack": "gullalder",
+"type": "pekeleken",
+"spice": 1,
+"text": "lar juletreet stå så lenge at barnebarna spør om det er påskepynt",
+"from": "2027-01-01"
+},
+{
+"id": "2701-49",
+"lang": "no",
+"pack": "gullalder",
+"type": "drikk_om",
+"spice": 1,
+"text": "måkt hele innkjørselen rett før brøytebilen kom og måtte måke på nytt",
+"from": "2027-01-01"
+},
+{
+"id": "2701-50",
+"lang": "no",
+"pack": "gullalder",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: les høyt et innlegg til velforeningens Facebook-gruppe om naboen som ikke har måkt fortauet. Sintest vinner, taper tar 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-51",
+"lang": "no",
+"pack": "gullalder",
+"type": "drikk_om",
+"spice": 1,
+"text": "lagt ut et bilde av strømregningen i en Facebook-gruppe",
+"from": "2027-01-01"
+},
+{
+"id": "2701-52",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "byttet en julegave og brugt tilgodebeviset på noget til dig selv",
+"from": "2027-01-01"
+},
+{
+"id": "2701-53",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "lever af rugbrød med leverpostej fra 5. januar til lønningsdag",
+"from": "2027-01-01"
+},
+{
+"id": "2701-54",
+"lang": "da",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvilken julegave har du byttet uden at sige det til den, der gav dig den? Svar eller drik 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-55",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 2,
+"text": "har matchet med den samme person på datingappen tre januarer i træk",
+"from": "2027-01-01"
+},
+{
+"id": "2701-56",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "råber ad dommeren under håndbold-VM, som om de selv har spillet på landsholdet",
+"from": "2027-01-01"
+},
+{
+"id": "2701-57",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "lovet dig selv tør januar og brudt det ved den første fredagsbar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-58",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "cyklet hjem i slud og set ud, som om du var faldet i havnen",
+"from": "2027-01-01"
+},
+{
+"id": "2701-60",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "lastet ned en treningsapp 1. januar og slettet den før helga",
+"from": "2027-01-01"
+},
+{
+"id": "2701-61",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "kjøpt nytt treningstøy som fortsatt har prislappen på",
+"from": "2027-01-01"
+},
+{
+"id": "2701-62",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "starter et nytt liv hver mandag",
+"from": "2027-01-01"
+},
+{
+"id": "2701-63",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "kommer til å ha flest kvitteringer fra matlevering i januar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-64",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "sagt «nytt år, ny meg» og ment det i over tre timer",
+"from": "2027-01-01"
+},
+{
+"id": "2701-65",
+"lang": "no",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hva er det første du skal gjøre annerledes i år, og hvorfor har du ikke gjort det før?",
+"from": "2027-01-01"
+},
+{
+"id": "2701-66",
+"lang": "no",
+"pack": "original",
+"type": "regel",
+"spice": 1,
+"text": "Ny januar: de neste 5 kortene må alle si «i år skal jeg ...» før de svarer. Den som glemmer det, drikker 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-67",
+"lang": "no",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "har lest flest selvhjelpsbøker uten å følge ett eneste råd",
+"from": "2027-01-01"
+},
+{
+"id": "2701-68",
+"lang": "no",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "satt deg et mål for året og allerede glemt hva det var",
+"from": "2027-01-01"
+},
+{
+"id": "2701-69",
+"lang": "no",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: hold en 20 sekunders motivasjonstale om et nytt og bedre liv. Bordet stemmer. Taper tar 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-70",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "laddat ner en träningsapp 1 januari och raderat den innan helgen",
+"from": "2027-01-01"
+},
+{
+"id": "2701-71",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "köpt nya träningskläder som fortfarande har prislappen kvar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-72",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "börjar ett nytt liv varje måndag",
+"from": "2027-01-01"
+},
+{
+"id": "2701-73",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "kommer att ha flest kvitton från matleverans i januari",
+"from": "2027-01-01"
+},
+{
+"id": "2701-74",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "sagt «nytt år, nytt jag» och menat det i mer än tre timmar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-75",
+"lang": "sv",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: vad är det första du ska göra annorlunda i år, och varför har du inte gjort det tidigare?",
+"from": "2027-01-01"
+},
+{
+"id": "2701-76",
+"lang": "sv",
+"pack": "original",
+"type": "regel",
+"spice": 1,
+"text": "Ny januari: de nästa 5 korten måste alla säga «i år ska jag ...» innan de svarar. Den som glömmer dricker 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-77",
+"lang": "sv",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "har läst flest självhjälpsböcker utan att följa ett enda råd",
+"from": "2027-01-01"
+},
+{
+"id": "2701-78",
+"lang": "sv",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "satt upp ett mål för året och redan glömt vad det var",
+"from": "2027-01-01"
+},
+{
+"id": "2701-79",
+"lang": "sv",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mot {spiller2}: håll ett 20 sekunder långt peppande tal om ett nytt och bättre liv. Bordet röstar. Förloraren dricker 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-80",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "downloaded a fitness app on 1 January and deleted it before the weekend",
+"from": "2027-01-01"
+},
+{
+"id": "2701-81",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "bought new gym kit that still has the tags on",
+"from": "2027-01-01"
+},
+{
+"id": "2701-82",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "starts a new life every Monday",
+"from": "2027-01-01"
+},
+{
+"id": "2701-83",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "will have the most takeaway receipts this January",
+"from": "2027-01-01"
+},
+{
+"id": "2701-84",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "said «new year, new me» and meant it for more than three hours",
+"from": "2027-01-01"
+},
+{
+"id": "2701-85",
+"lang": "en",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: what's the first thing you're doing differently this year, and why haven't you done it before?",
+"from": "2027-01-01"
+},
+{
+"id": "2701-86",
+"lang": "en",
+"pack": "original",
+"type": "regel",
+"spice": 1,
+"text": "Fresh January: for the next 5 cards, everyone has to say «this year I'm going to ...» before they answer. Forget it and you drink 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-87",
+"lang": "en",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "has read the most self-help books without following a single tip",
+"from": "2027-01-01"
+},
+{
+"id": "2701-88",
+"lang": "en",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "set a goal for the year and already forgotten what it was",
+"from": "2027-01-01"
+},
+{
+"id": "2701-89",
+"lang": "en",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} vs {spiller2}: give a 20-second pep talk about a fresh new life. The table votes. The loser drinks 3",
+"from": "2027-01-01"
+},
+{
+"id": "2701-90",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "hentet en træningsapp 1. januar og slettet den inden weekenden",
+"from": "2027-01-01"
+},
+{
+"id": "2701-91",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "købt nyt træningstøj, der stadig har prismærket på",
+"from": "2027-01-01"
+},
+{
+"id": "2701-92",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "starter et nyt liv hver mandag",
+"from": "2027-01-01"
+},
+{
+"id": "2701-93",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "kommer til at have flest kvitteringer fra madlevering i januar",
+"from": "2027-01-01"
+},
+{
+"id": "2701-94",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "sagt «nyt år, nyt mig» og ment det i mere end tre timer",
+"from": "2027-01-01"
+},
+{
+"id": "2701-95",
+"lang": "da",
+"pack": "original",
+"type": "sannhet",
+"spice": 1,
+"text": "{spiller}: hvad er det første, du gør anderledes i år, og hvorfor har du ikke gjort det før?",
+"from": "2027-01-01"
+},
+{
+"id": "2701-96",
+"lang": "da",
+"pack": "original",
+"type": "regel",
+"spice": 1,
+"text": "Ny januar: de næste 5 kort skal alle sige «i år vil jeg ...», før de svarer. Den, der glemmer det, drikker 2",
+"from": "2027-01-01"
+},
+{
+"id": "2701-97",
+"lang": "da",
+"pack": "original",
+"type": "pekeleken",
+"spice": 1,
+"text": "har læst flest selvhjælpsbøger uden at følge et eneste råd",
+"from": "2027-01-01"
+},
+{
+"id": "2701-98",
+"lang": "da",
+"pack": "original",
+"type": "drikk_om",
+"spice": 1,
+"text": "sat et mål for året og allerede glemt, hvad det var",
+"from": "2027-01-01"
+},
+{
+"id": "2701-99",
+"lang": "da",
+"pack": "original",
+"type": "duell",
+"spice": 1,
+"text": "{spiller} mod {spiller2}: hold en 20 sekunders peptalk om et nyt og bedre liv. Bordet stemmer. Taberen drikker 3",
+"from": "2027-01-01"
+}
+]
 }
