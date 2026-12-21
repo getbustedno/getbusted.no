@@ -15,7 +15,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'kort'
 TYPES = {'drikk_om', 'pekeleken', 'navnekort', 'regel', 'duell', 'runde', 'sannhet', 'hemmelig', 'sang', 'quiz'}
 SIPS = re.compile(r'\b(?:drikk|drikker|ta|tar|del ut|deler ut|drick|dricker|dela ut|delar ut|drink|drinks|take|takes|drik|tag|tager|uddel|uddeler) (\d+)', re.I)
-KEEP = ('id', 'lang', 'pack', 'type', 'spice', 'text', 'twist', 'minPlayers', 'a', 'tema', 'del')
+KEEP = ('id', 'lang', 'pack', 'type', 'spice', 'text', 'twist', 'minPlayers', 'a', 'tema', 'del', 'leserFri', 'timer')
+LANGS = ('no', 'sv', 'da', 'en')  # appen henter bare disse fra kortsamlingen
 
 def check(c):
     t = f"{c.get('text','')} {c.get('twist','') or ''}"
@@ -36,6 +37,7 @@ def main():
         releases = json.load(open(sys.argv[sys.argv.index('--releases') + 1], encoding='utf-8'))
     groups, bad = collections.defaultdict(list), []
     for c in cards:
+        if c.get('lang', 'no') not in LANGS: continue
         e = check(c)
         if e: bad.append((c.get('id'), ', '.join(e))); continue
         groups[(c.get('lang', 'no'), c.get('pack', 'original'))].append({k: c[k] for k in KEEP if k in c})
