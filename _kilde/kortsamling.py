@@ -16,7 +16,7 @@ OUT = ROOT / 'kort'
 TYPES = {'drikk_om', 'pekeleken', 'navnekort', 'regel', 'duell', 'runde', 'sannhet', 'hemmelig', 'sang', 'quiz'}
 SIPS = re.compile(r'\b(?:drikk|drikker|ta|tar|del ut|deler ut|drick|dricker|dela ut|delar ut|drink|drinks|take|takes|drik|tag|tager|uddel|uddeler) (\d+)', re.I)
 KEEP = ('id', 'lang', 'pack', 'type', 'spice', 'text', 'twist', 'minPlayers', 'a', 'tema', 'del', 'leserFri', 'timer')
-LANGS = ('no', 'sv', 'da', 'en')  # appen henter bare disse fra kortsamlingen
+LANGS = ('no', 'sv', 'da', 'en', 'ie')  # appen henter no/sv/da/en; ie fra app 1.0.6 (de og fi kan legges til når de skal oppdateres fra nett)
 
 def check(c):
     t = f"{c.get('text','')} {c.get('twist','') or ''}"
