@@ -8,7 +8,7 @@ import datetime, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OPPDATERT = '8. oktober 2026'
 # Informasjonskapselsiden er ikke endret 8. oktober, så den beholder gammel dato.
-OPPDATERT_SIDE = {'informasjonskapsler': '7. oktober 2026', 'konkurranse': '14. november 2026'}
+OPPDATERT_SIDE = {'informasjonskapsler': '7. oktober 2026', 'konkurranse': '14. november 2026', 'personvern': '21. desember 2026'}
 FIRMA = 'Snikkerbua Holding AS'
 ORGNR = '927 118 300'
 ADRESSE = 'Voldgata 27, 2000 Lillestrøm'
@@ -83,6 +83,7 @@ PERSONVERN = f"""
   <li>Navnene dere skriver inn og innstillingene deres lagres bare på telefonen.</li>
   <li>Kjøp går gjennom Apple eller Google. Vi bruker RevenueCat til å holde styr på hvilke pakker du eier, med en tilfeldig ID uten navn.</li>
   <li>Nettsiden teller besøk med Metricool bare hvis du sier ja. Sier du nei, sendes ingenting.</li>
+  <li>Rapporterer du et kort eller foreslår et land, sendes bare det du selv sender inn, uten navn eller ID.</li>
   <li>Appen er bare for personer som er minst 18 år.</li>
 </ul>
 
@@ -98,7 +99,7 @@ PERSONVERN = f"""
   <li>Tidligere kvelder (dato, spillernavn, antall kort, hvem som ble mest busted og vinnerlag, maks 200 kvelder) som brukes til oppsummeringen «Wrapped».</li>
   <li>Hvilke kjøp du eier (en kopi, så appen virker uten nett), status på julekalender, om appen har bedt om vurdering og om du har slått på pakkevarsler.</li>
 </ul>
-<p>Dette sendes ikke til oss eller andre, og det slettes når du sletter appen. Bruk ikke fullt navn eller sensitive opplysninger om andre som spillernavn: fornavn eller kallenavn holder. Appen sender ikke spillernavn, kortinnhold eller spillhistorikk til noen. Den bruker ikke mikrofon, kamera, kontakter, posisjon eller helsedata, og annonse-ID (AD_ID på Android, IDFA på iOS) brukes ikke.</p>
+<p>Dette sendes ikke til oss eller andre, og det slettes når du sletter appen. Bruk ikke fullt navn eller sensitive opplysninger om andre som spillernavn: fornavn eller kallenavn holder. Appen sender ikke spillernavn eller spillhistorikk til noen, og kortinnhold bare hvis du selv rapporterer et kort (se under). Den bruker ikke mikrofon, kamera, kontakter, posisjon eller helsedata, og annonse-ID (AD_ID på Android, IDFA på iOS) brukes ikke.</p>
 
 <h3>Kjøp</h3>
 <p>Kjøp gjøres i App Store eller Google Play. Apple og Google behandler betalingen og er selv ansvarlige for opplysningene de har om deg. Vi får aldri navnet ditt, e-postadressen din eller betalingsopplysningene dine.</p>
@@ -114,6 +115,10 @@ PERSONVERN = f"""
   <li>Appen kan be Apple eller Google vise en dialog for vurdering i butikken. Vi får ikke vite hva du svarer.</li>
   <li>Sangkort kan ha en knapp som åpner Spotify. Da gjelder Spotifys vilkår og personvernerklæring.</li>
 </ul>
+
+<h3>Rapporter kort og foreslå land</h3>
+<p>Du kan rapportere et kort (⋯ i spillet) eller foreslå et land vi ikke har ennå (i landvalget). Det sendes bare når du selv trykker Send: kortets nummer og tekst slik den står i kortsamlingen (uten navnene dere har skrevet inn), grunnen du valgte, det du eventuelt skriver, språk, appversjon og om det er iPhone eller Android. Ved landforslag sendes også telefonens språkinnstilling (for eksempel pl-PL). Det sendes ingen bruker-ID eller enhets-ID, og IP-adressen lagres ikke. Skriv ikke navn eller kontaktinfo i feltet.</p>
+<p>Rapportene tas imot og lagres av Cloudflare (Cloudflare, Inc.) i EU, som databehandler for oss. Vi får et kort varsel på mobilen via tjenesten ntfy med grunnen og kortnummeret, aldri det du har skrevet. Rapportene brukes bare til å rette kort og velge nye land. Behandlingsgrunnlaget er vår berettigede interesse i å rette feil og forbedre spillet (art. 6 nr. 1 f). Rapporter slettes senest etter 12 måneder.</p>
 
 <h2>Nettsidene</h2>
 <h3>Drift</h3>
@@ -131,6 +136,7 @@ PERSONVERN = f"""
   <li><b>På telefonen:</b> til du sletter appen. Avinstallerer du appen, slettes alt som er lagret lokalt.</li>
   <li><b>RevenueCat:</b> så lenge du kan ha behov for å gjenopprette kjøp, eller til du ber oss slette.</li>
   <li><b>Metricool (statistikk, bare med samtykke):</b> ligger hos Metricool så lenge vi bruker tjenesten. Trekker du samtykket, slutter vi å telle deg fra da.</li>
+  <li><b>Rapporter kort og landforslag:</b> slettes senest etter 12 måneder.</li>
   <li><b>GitHub (IP-adresse i serverlogger):</b> GitHub styrer selv hvor lenge sikkerhetslogger lagres.</li>
   <li><b>E-post til oss:</b> slettes når saken er avsluttet, med mindre vi må ta vare på den, for eksempel ved klage.</li>
   <li><b>Regnskapsdata:</b> Apple og Google utbetaler til oss og er ansvarlige for kjøpsdata i sine systemer. Vi følger lovkrav om oppbevaring av regnskapsmateriale.</li>
@@ -142,6 +148,7 @@ PERSONVERN = f"""
   <li><b>Apple Inc.</b> og <b>Google LLC / Google Ireland Ltd.</b>: butikkene der du kjøper. De er selv ansvarlige for opplysningene de har om deg.</li>
   <li><b>GitHub, Inc.</b> (GitHub Pages, USA): drift av nettsidene getbusted.no og getbusted.online.</li>
   <li><b>Metricool Software S.L.</b> (Madrid, Spania): databehandler for besøksstatistikk, bare hvis du har sagt ja.</li>
+  <li><b>Cloudflare, Inc.</b> (lagring i EU): databehandler for rapporter om kort og landforslag du sender fra appen.</li>
   <li>Offentlige myndigheter hvis loven krever det.</li>
 </ul>
 <p>Vi selger ikke personopplysninger.</p>
