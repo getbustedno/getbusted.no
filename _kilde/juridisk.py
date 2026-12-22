@@ -41,6 +41,16 @@ FOOTER = f"""<footer>
 </footer>"""
 
 
+# Samme side på getbusted.online (en, sv, da). Må stemme med adressene i build.py der.
+HREFLANG = {'personvern': ('/privacy/', '/se/integritet/', '/dk/privatliv/'), 'vilkar': ('/terms/', '/se/villkor/', '/dk/vilkaar/'),
+            'kjop': ('/purchases/', '/se/kop/', '/dk/koeb/'), 'informasjonskapsler': ('/cookies/', '/se/cookies/', '/dk/cookies/')}
+
+def hreflang(slug):
+    if slug not in HREFLANG: return ''
+    en, sv, da = ('https://getbusted.online' + u for u in HREFLANG[slug])
+    return ''.join(f'\n<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in
+                   (('no', f'https://getbusted.no/{slug}/'), ('en', en), ('sv', sv), ('da', da), ('x-default', en)))
+
 def page(slug, title, desc, body):
     return f"""<!doctype html>
 <html lang="no">
@@ -49,7 +59,7 @@ def page(slug, title, desc, body):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} - Get Busted</title>
 <meta name="description" content="{desc}">
-<link rel="canonical" href="https://getbusted.no/{slug}/">
+<link rel="canonical" href="https://getbusted.no/{slug}/">{hreflang(slug)}
 <meta name="theme-color" content="#2B2B2B">
 <link rel="icon" href="/img/favicon.png">
 <link rel="preload" href="/fonts/bsc-900Black_Italic.woff2" as="font" type="font/woff2" crossorigin>

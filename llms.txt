@@ -4,7 +4,7 @@
 
 Fakta:
 - Nivåer: Mild, Frekk og Get Fu**ed (det drøyeste). Nivåene bygger på hverandre: Frekk tar med Mild, og Get Fu**ed tar med alt.
-- Pakker fra start: Original, Halloween, Jul, Nach og Hytta. Senere: Reise, Student, Utdrikningslag, Fotball, Sport, Gullalder (50+), Afterski, Påske, Sommer, 17. mai, Girls, Boys og Bygdefest.
+- Pakker ute nå: Original, Halloween, Jul, Nach, Hytta, Reise, Student, Utdrikningslag, Fotball, Sport og Gullalder (50+). Kommer i 2027: Afterski, Påske, Sommer, 17. mai, Girls, Boys og Bygdefest.
 - Funksjoner: lagspill (duoer eller Rød mot Blå), Rapid, hemmelige oppdrag, vri-kort, odds-kort, sangkort, stor tekst, «Kvelden i tall» og alkoholfri modus med poeng.
 - Pris: gratis å starte (50 Original-kort hver kveld). Temapakker og Get Fu**ed-nivået er engangskjøp. Busted+ låser opp alt med én betaling. Ingen abonnement og ingen reklame.
 - Ansvarlig spill: alkoholfri modus er alltid med, og alle kort kan hoppes over.
@@ -12,7 +12,8 @@ Fakta:
 
 ## Sider
 - [Forside](https://getbusted.no/): pakker, priser og ofte stilte spørsmål
+- [Festleker for voksne](https://getbusted.no/festleker-for-voksne/): åtte leker uten utstyr, med regler
 - [Hjelp](https://getbusted.no/hjelp/)
 - [Kjøp og refusjon](https://getbusted.no/kjop/)
 - [Personvern](https://getbusted.no/personvern/)
-- [English](https://getbusted.online/), [Svenska](https://getbusted.online/se/), [Dansk](https://getbusted.online/dk/)
+- [English](https://getbusted.online/), [Svenska](https://getbusted.online/se/), [Dansk](https://getbusted.online/dk/), [Suomi](https://getbusted.online/fi/), [Deutsch](https://getbusted.online/de/), [Ireland](https://getbusted.online/ie/)
