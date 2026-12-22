@@ -13,6 +13,7 @@ Fakta:
 ## Sider
 - [Forside](https://getbusted.no/): pakker, priser og ofte stilte spørsmål
 - [Festleker for voksne](https://getbusted.no/festleker-for-voksne/): åtte leker uten utstyr, med regler
+- [Jeg har aldri](https://getbusted.no/jeg-har-aldri/): regler og 32 påstander til å lese høyt
 - [Hjelp](https://getbusted.no/hjelp/)
 - [Kjøp og refusjon](https://getbusted.no/kjop/)
 - [Personvern](https://getbusted.no/personvern/)

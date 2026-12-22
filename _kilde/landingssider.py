@@ -1,6 +1,8 @@
 # Landingssider per anledning for getbusted.no (SEO og AI-søk). Kjør: python3 _kilde/landingssider.py
 # Regler: ingen alkoholord (alkoholloven § 9-2), bare oppdiktede navn, kortene hentet fra appen (test-bygg, okt 2026).
-import html, json, pathlib
+import html, json, pathlib, sys
+sys.dont_write_bytecode = True
+import aldri as AL
 E = html.escape
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://getbusted.no'
@@ -124,7 +126,7 @@ FOOTER = HEAD_FOOT[HEAD_FOOT.index('<footer>'):HEAD_FOOT.index('</footer>') + le
 NAV = '<header class="nav"><div class="wrap"><a class="brand" href="/"><img src="/img/logo.png" alt="">Get Busted</a><nav><a href="/#pakker">Pakker</a><a href="/#priser">Priser</a><a href="/hjelp/">Hjelp</a></nav></div></header>'
 
 def others(cur):
-    return f'<a href="/{GUIDE["slug"]}/">{E(GUIDE["menu"])}</a> · ' + ' · '.join(f'<a href="/{p["slug"]}/">{E(p["h1"][1].capitalize())}</a>' for p in PAGES if p['slug'] != cur)
+    return f'<a href="/{GUIDE["slug"]}/">{E(GUIDE["menu"])}</a> · <a href="/jeg-har-aldri/">Jeg har aldri</a> · ' + ' · '.join(f'<a href="/{p["slug"]}/">{E(p["h1"][1].capitalize())}</a>' for p in PAGES if p['slug'] != cur)
 
 def _badges():
     # Butikkmerkene fra forsiden (ekte lenker)
@@ -135,11 +137,15 @@ BADGES = _badges()
 
 HREF = {'julebord': ('/christmas-party/', '/se/julbord/', '/dk/julefrokost/'), 'jul-og-nyttar': ('/christmas-and-new-year/', '/se/jul-och-nyar/', '/dk/jul-og-nytaar/'), 'hyttetur': ('/cabin-weekend/', '/se/stugan/', '/dk/sommerhus/'), 'utdrikningslag': ('/stag-and-hen/', '/se/svensexa-mohippa/', '/dk/polterabend/')}
 
+# Sider som også finnes for Finland, Tyskland og Irland
+HREF_NYE = {'utdrikningslag': (('fi', '/fi/polttarit/'), ('sv-FI', '/fi/sv/mohippa-svensexa/'), ('de', '/de/jga-spiele/'), ('en-IE', '/ie/hen-and-stag-games/'))}
+
 def hreflang(slug, url):
     if slug not in HREF: return ''
     en, sv, da = HREF[slug]; o = 'https://getbusted.online'
+    nye = ''.join(f'<link rel="alternate" hreflang="{l}" href="{o}{u}">\n' for l, u in HREF_NYE.get(slug, ()))
     return (f'<link rel="alternate" hreflang="no" href="{url}">\n<link rel="alternate" hreflang="en" href="{o}{en}">\n'
-            f'<link rel="alternate" hreflang="sv" href="{o}{sv}">\n<link rel="alternate" hreflang="da" href="{o}{da}">\n<link rel="alternate" hreflang="x-default" href="{o}{en}">\n')
+            f'<link rel="alternate" hreflang="sv" href="{o}{sv}">\n<link rel="alternate" hreflang="da" href="{o}{da}">\n{nye}<link rel="alternate" hreflang="x-default" href="{o}{en}">\n')
 
 def year_html():
     # «Hele året»-stripa fra forsiden, med lenke til pakkelista der
@@ -246,6 +252,8 @@ GUIDE_HREF = (('no', SITE + '/festleker-for-voksne/'),) + tuple((l, 'https://get
     ('en', '/party-games-for-adults/'), ('sv', '/se/festlekar-for-vuxna/'), ('da', '/dk/festlege-for-voksne/'), ('fi', '/fi/bilepelit-aikuisille/'),
     ('sv-FI', '/fi/sv/festlekar-for-vuxna/'), ('de', '/de/partyspiele-fuer-erwachsene/'), ('en-IE', '/ie/party-games-for-adults/'), ('x-default', '/party-games-for-adults/')))
 
+NEVER = ' <a href="/jeg-har-aldri/">32 påstander</a>'
+
 def guide_page(g):
     url = f'{SITE}/{g["slug"]}/'
     ld = {'@context': 'https://schema.org', '@graph': [
@@ -254,11 +262,11 @@ def guide_page(g):
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Get Busted', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': g['menu'], 'item': url}]},
         {'@type': 'ItemList', 'name': g['menu'], 'numberOfItems': len(g['games']), 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': h, 'description': t} for i, (h, t) in enumerate(g['games'], 1)]},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in g['faq']]}]}
-    games = ''.join(f"<li class='feature'><h3>{i}. {E(h)}</h3><p>{E(t)}</p></li>" for i, (h, t) in enumerate(g['games'], 1))
+    games = ''.join(f"<li class='feature'><h3>{i}. {E(h)}</h3><p>{E(t)}{NEVER if h == 'Jeg har aldri' else ''}</p></li>" for i, (h, t) in enumerate(g['games'], 1))
     tips = ''.join(f'<li>{E(t)}</li>' for t in g['tips'])
     cards = ''.join(f"<figure class='sample' style='--c:{c}'><figcaption>{E(n)}</figcaption><p class='sample-head'>{E(h)}</p><blockquote>{E(t)}</blockquote></figure>" for n, c, h, t in g['cards'])
     faq = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in g['faq'])
-    more = ' · '.join(f'<a href="/{p["slug"]}/">{E(p["h1"][1].capitalize())}</a>' for p in PAGES)
+    more = others(g['slug']).split(' · ', 1)[1]
     main = f'''<main id="innhold">
 <section class="hero lp">
   <div class="wrap">
@@ -299,12 +307,28 @@ def guide_page(g):
   </div>
 </section>
 </main>'''
+    return frame(g['slug'], g['title'], g['desc'], '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>', GUIDE_HREF, main)
+
+def frame(slug, title, desc, ld, hrefs, main):
     # Samme hode og bunn som de andre landingssidene
     import re as _re
-    s = page({**PAGES[0], 'slug': g['slug'], 'title': g['title'], 'desc': g['desc']})
-    s = _re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>', s, count=1, flags=_re.S)
-    s = s.replace(f'<link rel="canonical" href="{url}">\n', f'<link rel="canonical" href="{url}">\n' + ''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">\n' for l, u in GUIDE_HREF), 1)
+    url = f'{SITE}/{slug}/'
+    s = page({**PAGES[0], 'slug': slug, 'title': title, 'desc': desc})
+    s = _re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: ld, s, count=1, flags=_re.S)
+    s = s.replace(f'<link rel="canonical" href="{url}">\n', f'<link rel="canonical" href="{url}">\n' + ''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">\n' for l, u in hrefs), 1)
     return _re.sub(r'<main id="innhold">.*</main>', lambda m: main, s, count=1, flags=_re.S)
+
+# Jeg har aldri: regler og 32 påstander. Tekst i _kilde/aldri.py.
+ALDRI = dict(AL.ALDRI['no'], slug='jeg-har-aldri')
+
+def aldri_page(g):
+    codes = {'fs': 'sv-FI', 'ie': 'en-IE'}
+    href = [(codes.get(l, l), u if u.startswith('http') else 'https://getbusted.online' + u) for l, u in AL.ALDRI_PATH.items()]
+    href.append(('x-default', 'https://getbusted.online' + AL.ALDRI_PATH['en']))
+    lenker = others(g['slug']).replace('<a href="/jeg-har-aldri/">Jeg har aldri</a> · ', '')
+    more = f'<p class="lp-more">Flere leker: {lenker}</p>'
+    main = '<main id="innhold">\n' + AL.body(g, BADGES, 'For voksne, minst 18 år. Alkoholfri modus er alltid med.', 'Spørsmål', 'Ofte spurt', more) + '\n</main>'
+    return frame(g['slug'], g['title'], g['desc'], AL.jsonld(g, f'{SITE}/{g["slug"]}/', 'no', SITE + '/'), href, main)
 
 (ROOT / GUIDE['slug']).mkdir(exist_ok=True)
 (ROOT / GUIDE['slug'] / 'index.html').write_text(guide_page(GUIDE), encoding='utf-8')
@@ -315,7 +339,10 @@ for p in PAGES:
 
 # Sitemap: legg til sidene
 sm = ROOT / 'sitemap.xml'; s = sm.read_text(encoding='utf-8')
-for p in [GUIDE] + PAGES:
+(ROOT / ALDRI['slug']).mkdir(exist_ok=True)
+(ROOT / ALDRI['slug'] / 'index.html').write_text(aldri_page(ALDRI), encoding='utf-8')
+
+for p in [GUIDE, ALDRI] + PAGES:
     loc = f'<url><loc>{SITE}/{p["slug"]}/</loc></url>'
     if loc not in s: s = s.replace('</urlset>', loc + '\n</urlset>')
 sm.write_text(s, encoding='utf-8')
