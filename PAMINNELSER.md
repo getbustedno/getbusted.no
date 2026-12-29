@@ -9,9 +9,13 @@ Gjør dette 1. januar 2027 (eller før):
 2. I `_kilde/juridisk.py`: sett `LAUNCH_PRICE_ACTIVE = False`. Siden viser da bare 299 kr.
 3. Kjør `python3 _kilde/juridisk.py` og kontroller /kjop/.
 4. Gjør tilsvarende i getbusted.online (`build.py`, samme konstanter).
-5. Sjekk at forsiden, butikkoppføringene og SoMe ikke fortsatt sier 249 kr.
+5. Sjekk at butikkoppføringene og SoMe ikke fortsatt sier 249 kr. Forsiden bytter til 299 kr av seg selv (`tilbud.js`).
 
 Generatoren stopper med en feilmelding hvis den kjøres 1. januar 2027 eller senere mens `LAUNCH_PRICE_ACTIVE = True`. Konstanten `PRICE_CHANGE_DATE` står øverst i `_kilde/juridisk.py`.
+
+## Tilbud på forsiden
+
+Tilbud ligger i `tilbud.js` (samme fil i getbusted.online) med start, slutt, pris og tekst per land. De vises og forsvinner av seg selv. Forhåndsvis en dato med `?tilbud=2026-12-31T12:00`.
 
 ## Ved hvert pakkeslipp: oppdater kortantall og pakketall
 

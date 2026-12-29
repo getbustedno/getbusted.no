@@ -244,6 +244,7 @@ def page(p):
 </main>
 {FOOTER}
 <script src="/pakkeinfo.js" defer></script>
+<script src="/tilbud.js" defer></script>
 </body>
 </html>
 '''
