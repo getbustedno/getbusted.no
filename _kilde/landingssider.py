@@ -3,6 +3,7 @@
 import html, json, pathlib, sys
 sys.dont_write_bytecode = True
 import aldri as AL
+from rebus import REBUS
 E = html.escape
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://getbusted.no'
@@ -61,7 +62,7 @@ PAGES = [
   faq=[('Funker appen uten nett?', 'Ja, kortene ligger i appen. Last ned appen og pakkene du vil bruke før dere drar.'),
        ('Hvor mange kan være med?', 'Fra 2 til 30 spillere, og dere kan legge til eller fjerne folk underveis.'),
        ('Hva koster Hytta-pakka?', '49 kr som engangskjøp. Prøv 5 kort gratis først.')]),
- dict(slug='utdrikningslag', color='#E94B8A', cover='cover_utdrikning', pack='Utdrikningslag', status='Ute nå',
+ dict(slug='utdrikningslag', ekstra='<p>Skal dere ha rebusløp? <a href="/rebuslop-utdrikningslag/">Her er åtte ferdige rebuser med fasit</a>.</p>', color='#E94B8A', cover='cover_utdrikning', pack='Utdrikningslag', status='Ute nå',
   title='Leker til utdrikningslag - Get Busted',
   desc='Leker og spill til utdrikningslaget: kort om forloveren, talen og bryllupet. Get Busted - festspill for voksne 18+ på én telefon. Med egen Utdrikningslag-pakke.',
   h1=('Leker til ', 'utdrikningslaget'),
@@ -126,7 +127,7 @@ FOOTER = HEAD_FOOT[HEAD_FOOT.index('<footer>'):HEAD_FOOT.index('</footer>') + le
 NAV = '<header class="nav"><div class="wrap"><a class="brand" href="/"><img src="/img/logo.png" alt="">Get Busted</a><nav><a href="/#pakker">Pakker</a><a href="/#priser">Priser</a><a href="/hjelp/">Hjelp</a></nav></div></header>'
 
 def others(cur):
-    return f'<a href="/{GUIDE["slug"]}/">{E(GUIDE["menu"])}</a> · <a href="/jeg-har-aldri/">Jeg har aldri</a> · ' + ' · '.join(f'<a href="/{p["slug"]}/">{E(p["h1"][1].capitalize())}</a>' for p in PAGES if p['slug'] != cur)
+    return f'<a href="/{GUIDE["slug"]}/">{E(GUIDE["menu"])}</a> · <a href="/jeg-har-aldri/">Jeg har aldri</a> · ' + ' · '.join(f'<a href="/{p["slug"]}/">{E(p["h1"][1].capitalize())}</a>' for p in PAGES if p['slug'] != cur) + ('' if cur == REBUS['slug'] else f' · <a href="/{REBUS["slug"]}/">{E(REBUS["menu"])}</a>')
 
 def _badges():
     # Butikkmerkene fra forsiden (ekte lenker)
@@ -227,7 +228,7 @@ def page(p):
     <p class="kicker">Hvorfor Get Busted</p>
     <h2>Laget for <em>kvelden</em></h2>
     <div class="features three">{why}</div>
-    <div class="lp-tips"><h3>Slik får dere mest ut av det</h3><ul>{tips}</ul></div>
+    <div class="lp-tips"><h3>Slik får dere mest ut av det</h3><ul>{tips}</ul>{p.get('ekstra', '')}</div>
   </div>
 </section>
 
@@ -331,6 +332,73 @@ def aldri_page(g):
     main = '<main id="innhold">\n' + AL.body(g, BADGES, 'For voksne, minst 18 år. Alkoholfri modus er alltid med.', 'Spørsmål', 'Ofte spurt', more) + '\n</main>'
     return frame(g['slug'], g['title'], g['desc'], AL.jsonld(g, f'{SITE}/{g["slug"]}/', 'no', SITE + '/'), href, main)
 
+# Rebusløp til utdrikningslag. Tekst i _kilde/rebus.py. Finnes bare på norsk.
+def rebus_page(g):
+    url = f'{SITE}/{g["slug"]}/'; pink = '#E94B8A'
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', '@id': url, 'url': url, 'name': g['title'], 'description': g['desc'], 'inLanguage': 'no',
+         'about': {'@id': 'https://getbusted.no/#app'}, 'isPartOf': {'@type': 'WebSite', 'url': SITE + '/', 'name': 'Get Busted'}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Get Busted', 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Leker til utdrikningslaget', 'item': SITE + '/utdrikningslag/'}, {'@type': 'ListItem', 'position': 3, 'name': g['menu'], 'item': url}]},
+        {'@type': 'ItemList', 'name': 'Rebuser til utdrikningslag', 'numberOfItems': len(g['poster']), 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': r, 'description': f'{hint} Fasit: {svar}.'} for i, (r, hint, svar, _) in enumerate(g['poster'], 1)]},
+        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in g['faq']]}]}
+    poster = ''.join(f"<li class='feature'><h3>{i}. {E(r)}</h3><p>{E(hint)} <b>Fasit: {E(svar)}.</b></p><p>Oppgave: {E(opp)}</p></li>" for i, (r, hint, svar, opp) in enumerate(g['poster'], 1))
+    steg = ''.join(f'<li>{E(t)}</li>' for t in g['steg'])
+    tips = ''.join(f'<li>{E(t)}</li>' for t in g['tips'])
+    cards = ''.join(f"<figure class='sample' style='--c:{pink}'><figcaption>Utdrikningslag</figcaption><p class='sample-head'>{E(P)}</p><blockquote>{E(t)}</blockquote></figure>" for t in g['cards'])
+    faq = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in g['faq'])
+    main = f'''<main id="innhold">
+<section class="hero lp">
+  <div class="wrap">
+    <div>
+      <p class="kicker">{E(g['kicker'])}</p>
+      <h1>{E(g['h1'][0])}<em>{E(g['h1'][1])}</em></h1>
+      <p class="lead">{E(g['lead'])}</p>
+    </div>
+    <div class="stage lp-stage" aria-hidden="true"><img class="cover" src="/img/cover_utdrikning.jpg" alt="" style="--c:{pink}" width="360" height="503"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="kicker">Rebusene</p>
+    <h2>Åtte rebuser med <em>fasit</em></h2>
+    <ol class="features games">{poster}</ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Slik lager dere <em>løpet</em></h2>
+    <div class="lp-tips"><ol>{steg}</ol></div>
+    <div class="lp-tips"><h3>Gode råd</h3><ul>{tips}</ul></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>{E(g['appH'][0])}<em>{E(g['appH'][1])}</em></h2>
+    <p class="lead">{E(g['appLead'])}</p>
+    {BADGES}
+    <p class="note">For voksne, minst 18 år. Alkoholfri modus er alltid med. <a href="/utdrikningslag/">Flere leker til utdrikningslaget</a>.</p>
+    <div class="samples">{cards}</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:820px">
+    <p class="kicker">Spørsmål</p>
+    <h2>Ofte spurt</h2>
+    {faq}
+    <p class="lp-more">Flere leker: {others(g['slug'])}</p>
+  </div>
+</section>
+</main>'''
+    return frame(g['slug'], g['title'], g['desc'], '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>', (), main)
+
+(ROOT / REBUS['slug']).mkdir(exist_ok=True)
+(ROOT / REBUS['slug'] / 'index.html').write_text(rebus_page(REBUS), encoding='utf-8')
+
 (ROOT / GUIDE['slug']).mkdir(exist_ok=True)
 (ROOT / GUIDE['slug'] / 'index.html').write_text(guide_page(GUIDE), encoding='utf-8')
 
@@ -343,7 +411,7 @@ sm = ROOT / 'sitemap.xml'; s = sm.read_text(encoding='utf-8')
 (ROOT / ALDRI['slug']).mkdir(exist_ok=True)
 (ROOT / ALDRI['slug'] / 'index.html').write_text(aldri_page(ALDRI), encoding='utf-8')
 
-for p in [GUIDE, ALDRI] + PAGES:
+for p in [GUIDE, ALDRI, REBUS] + PAGES:
     loc = f'<url><loc>{SITE}/{p["slug"]}/</loc></url>'
     if loc not in s: s = s.replace('</urlset>', loc + '\n</urlset>')
 sm.write_text(s, encoding='utf-8')
