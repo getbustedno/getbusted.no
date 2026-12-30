@@ -1,6 +1,30 @@
 {
  "v": 1,
  "files": {
+  "au/fotball": {
+   "h": "283ea24de62a",
+   "n": 154
+  },
+  "au/nach": {
+   "h": "7428f7ebc84a",
+   "n": 156
+  },
+  "au/original": {
+   "h": "2019e3c050e9",
+   "n": 202
+  },
+  "au/sommer": {
+   "h": "16c181ee8ea4",
+   "n": 153
+  },
+  "au/student": {
+   "h": "416487c4eace",
+   "n": 158
+  },
+  "au/utdrikning": {
+   "h": "21734b7dec71",
+   "n": 151
+  },
   "da/fotball": {
    "h": "e41658ba4352",
    "n": 240
