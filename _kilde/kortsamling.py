@@ -14,9 +14,9 @@ import hashlib, json, re, sys, collections, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'kort'
 TYPES = {'drikk_om', 'pekeleken', 'navnekort', 'regel', 'duell', 'runde', 'sannhet', 'hemmelig', 'sang', 'quiz'}
-SIPS = re.compile(r'\b(?:drikk|drikker|ta|tar|del ut|deler ut|drick|dricker|dela ut|delar ut|drink|drinks|take|takes|drik|tag|tager|uddel|uddeler) (\d+)', re.I)
+SIPS = re.compile(r'\b(?:drikk|drikker|ta|tar|del ut|deler ut|drick|dricker|dela ut|delar ut|drink|drinks|take|takes|drik|tag|tager|uddel|uddeler|drekktu|drekkur|drekka|drekkið|gefðu|gefur|gefa) (\d+)', re.I)
 KEEP = ('id', 'lang', 'pack', 'type', 'spice', 'text', 'twist', 'minPlayers', 'a', 'tema', 'del', 'leserFri', 'timer')
-LANGS = ('no', 'sv', 'da', 'en', 'ie', 'au')  # appen henter no/sv/da/en; ie og au fra app 1.0.6 (de og fi kan legges til når de skal oppdateres fra nett)
+LANGS = ('no', 'sv', 'da', 'en', 'ie', 'au', 'is')  # appen henter no/sv/da/en; ie, au og is fra app 1.0.6 (de og fi kan legges til når de skal oppdateres fra nett)
 
 def check(c):
     t = f"{c.get('text','')} {c.get('twist','') or ''}"

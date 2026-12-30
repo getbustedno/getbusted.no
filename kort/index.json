@@ -276,6 +276,18 @@
   "sv/utdrikning": {
    "h": "fde7581b8937",
    "n": 242
+  },
+  "is/jul": {
+   "h": "93dc5127f12a",
+   "n": 164
+  },
+  "is/original": {
+   "h": "ddf0c4693bb8",
+   "n": 164
+  },
+  "is/utihatid": {
+   "h": "46f02eb07847",
+   "n": 157
   }
  },
  "rapport": "https://getbusted-statistikk.getbusted-no.workers.dev/r"
