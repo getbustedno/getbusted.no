@@ -1,17 +1,8 @@
 # Påminnelser
 
-## 1. januar 2027: lanseringsprisen på Busted+ utløper
+## Pris på Busted+
 
-Siden /kjop/ sier at Busted+ koster 249 kr til og med 31. desember 2026 og 299 kr fra 1. januar 2027.
-
-Gjør dette 1. januar 2027 (eller før):
-1. Bekreft at prisen i App Store og Google Play er endret til 299 kr.
-2. I `_kilde/juridisk.py`: sett `LAUNCH_PRICE_ACTIVE = False`. Siden viser da bare 299 kr.
-3. Kjør `python3 _kilde/juridisk.py` og kontroller /kjop/.
-4. Gjør tilsvarende i getbusted.online (`build.py`, samme konstanter).
-5. Sjekk at butikkoppføringene og SoMe ikke fortsatt sier 249 kr. Forsiden bytter til 299 kr av seg selv (`tilbud.js`).
-
-Generatoren stopper med en feilmelding hvis den kjøres 1. januar 2027 eller senere mens `LAUNCH_PRICE_ACTIVE = True`. Konstanten `PRICE_CHANGE_DATE` står øverst i `_kilde/juridisk.py`.
+299 kr fra 1. januar 2027 (lanseringsprisen er avsluttet). Endres prisen: butikkene, `index.html` (priser) og PRISTEKST i `_kilde/juridisk.py`.
 
 ## Tilbud på forsiden
 
@@ -26,7 +17,6 @@ Forsiden (index.html: meta description, og:description, ingress og tallboksene) 
 - Løftet om prisavslag hvis en Busted+-pakke ikke kommer (/kjop/). Lovfestede rettigheter ved feil står igjen.
 - All omtale av fysisk kortstokk/fysiske produkter (/kjop/, /vilkar/, forsiden: «Mer enn en kortstokk» er nå «Mer enn bare kort»).
 - «Over 18 år» er byttet til «minst 18 år» (vilkår, kjøp, personvern, bunntekst, forsiden, hjelp).
-- Prisene 249 kr (til og med 31. desember 2026) og 299 kr (fra 1. januar 2027) står som før på /kjop/.
 
 ## Før Sverige-lanseringen: personvernsidene på getbusted.online
 

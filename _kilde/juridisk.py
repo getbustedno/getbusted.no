@@ -3,35 +3,21 @@ Kjør fra roten av repoet: python3 _kilde/juridisk.py
 Mappen _kilde publiseres ikke (GitHub Pages hopper over mapper som starter med _).
 Engelsk, svensk og dansk versjon ligger på getbusted.online (build.py der).
 """
-import datetime, pathlib, re, sys
+import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OPPDATERT = '8. oktober 2026'
 # Informasjonskapselsiden er ikke endret 8. oktober, så den beholder gammel dato.
-OPPDATERT_SIDE = {'informasjonskapsler': '7. oktober 2026', 'konkurranse': '14. november 2026', 'personvern': '21. desember 2026'}
+OPPDATERT_SIDE = {'kjop': '1. januar 2027', 'informasjonskapsler': '7. oktober 2026', 'konkurranse': '14. november 2026', 'personvern': '21. desember 2026'}
 FIRMA = 'Snikkerbua Holding AS'
 ORGNR = '927 118 300'
 ADRESSE = 'Voldgata 27, 2000 Lillestrøm'
 EPOST = 'kontakt@getbusted.no'
 MAIL = f'<a href="mailto:{EPOST}">{EPOST}</a>'
 
-# ---------------------------------------------------------------------------
-# PÅMINNELSE OM PRISENDRING (se også PAMINNELSER.md)
-# Lanseringsprisen på Busted+ (249 kr) gjelder til og med 31. desember 2026.
-# TODO 2027-01-01: sett LAUNCH_PRICE_ACTIVE = False (siden viser da bare 299 kr),
-# sjekk at prisen i App Store og Google Play er endret til 299 kr samme dag, og oppdater getbusted.online/build.py likt.
-# Generatoren stopper med feilmelding hvis den kjøres etter denne datoen mens lanseringsprisen fortsatt står.
-PRICE_CHANGE_DATE = datetime.date(2027, 1, 1)
-LAUNCH_PRICE_ACTIVE = True
-if LAUNCH_PRICE_ACTIVE and datetime.date.today() >= PRICE_CHANGE_DATE:
-    sys.exit('STOPP: Lanseringsprisen (249 kr) gjaldt til og med 31. desember 2026. Endre prisen på kjop-siden til 299 kr '
-             '(sett LAUNCH_PRICE_ACTIVE = False i _kilde/juridisk.py), bekreft prisene i App Store og Google Play, og se PAMINNELSER.md.')
-if LAUNCH_PRICE_ACTIVE:
-    PRISTEKST = ('Busted+ koster 249 kr i lanseringsperioden til og med 31. desember 2026, og 299 kr fra 1. januar 2027. '
-                 'Prisen du ser i butikken når du kjøper, er den som gjelder. Prisendringer påvirker ikke det du allerede har kjøpt.')
-else:
-    PRISTEKST = ('Busted+ koster 299 kr. Prisen du ser i butikken når du kjøper, er den som gjelder. '
-                 'Prisendringer påvirker ikke det du allerede har kjøpt.')
+# Prisen på Busted+ i Norge er 299 kr fra 1. januar 2027. Må stemme med butikkene, tilbud.js og index.html.
+PRISTEKST = ('Busted+ koster 299 kr. Prisen du ser i butikken når du kjøper, er den som gjelder. '
+             'Prisendringer påvirker ikke det du allerede har kjøpt.')
 
 FOOTER = f"""<footer>
   <div class="wrap">
@@ -227,7 +213,6 @@ VILKAR = f"""
 
 # Kjøpsvilkår (salgsvilkår): kjøp, Busted+, pris, angrerett, refusjon og reklamasjon.
 # Beslutning 12: «Pakker som kommer» bruker den snevre avgrensningen fra salgsvilkar.md til advokaten har sett på det.
-# Beslutning 13: lanseringsprisen står (se PRISTEKST og PRICE_CHANGE_DATE øverst).
 # Beslutning 14: «14 dager» som refusjonsløfte og Googles «48 timer» er fjernet. Angrerett står bare som forklaring av lovens hovedregel.
 # JURIDISK USIKKERT: (1) Oppfyller Apples og Googles kjøpsdialog angrerettloven § 22 bokstav n (uttrykkelig samtykke, bekreftelse, varig medium), og hvem er selger?
 # JURIDISK USIKKERT: (2) «så lenge vi tilbyr appen» og hva som skjer ved nedleggelse (avtaleloven § 36, markedsføringsloven).
@@ -256,7 +241,7 @@ KJOP = f"""
 <p>Vi bestemmer selv hvor mange pakker som slippes og når. Busted+ er et engangskjøp. Vi trekker aldri penger automatisk.</p>
 <p>Pakker med senere slippdato vises som «Kommer» og kan ikke kjøpes enkeltvis før de er sluppet. Busted+ låser dem opp automatisk på slippdatoen. Blir en pakke forsinket, låses den opp når den kommer.</p>
 
-<h2>Pris og lanseringspris</h2>
+<h2>Pris</h2>
 <p>{PRISTEKST}</p>
 
 <h2>Angrerett</h2>
